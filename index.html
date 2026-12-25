@@ -1,0 +1,2815 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+
+<head>
+   <meta charset="utf-8" />
+   <meta http-equiv="x-ua-compatible" content="ie=edge" />
+   <meta name="viewport" content="width=device-width, initial-scale=1" />
+   <meta name="description" content="Touhidul Islam - CS Graduate & Aspiring Data Scientist. Portfolio showcasing projects in AI/ML, web development, and game design. Skilled in Python, Laravel, Django, React, and SQL." />
+
+   <!-- Site Title -->
+   <!--title>Gerold - Personal Portfolio HTML5 Template</title-->
+   <title>Touhidul Islam - Personal Portfolio</title>
+
+   <!-- Place favicon.ico in the root directory -->
+   <!--link rel="apple-touch-icon" href="./assets/img/favicon.png" /-->
+   <!--link rel="shortcut icon" type="image/png" href="./assets/img/favicon.png" /-->
+   <link rel="apple-touch-icon" href="./assets/img/Tota favicon.png" />
+   <link rel="shortcut icon" type="image/png" href="./assets/img/Tota favicon.png" />
+
+   <!-- CSS here -->
+   <link rel="stylesheet" href="assets/css/animate.min.css" />
+   <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+   <link rel="stylesheet" href="assets/css/font-awesome-pro.min.css" />
+   <link rel="stylesheet" href="assets/css/flaticon_gerold.css" />
+   <link rel="stylesheet" href="assets/css/nice-select.css" />
+   <link rel="stylesheet" href="assets/css/backToTop.css" />
+   <link rel="stylesheet" href="assets/css/owl.carousel.min.css" />
+   <link rel="stylesheet" href="assets/css/swiper.min.css" />
+   <link rel="stylesheet" href="assets/css/odometer-theme-default.css" />
+   <link rel="stylesheet" href="assets/css/magnific-popup.css" />
+   <link rel="stylesheet" href="assets/css/main.css" />
+   <link rel="stylesheet" href="assets/css/light-mode.css" />
+   <link rel="stylesheet" href="assets/css/responsive.css" />
+
+   <!-- Globe.gl -->
+   <script src="https://unpkg.com/globe.gl@2.27.2/dist/globe.gl.min.js"></script>
+   <!-- D3.js for Skill Constellation -->
+   <script src="https://d3js.org/d3.v7.min.js"></script>
+   <!-- tsParticles -->
+   <script src="https://cdn.jsdelivr.net/npm/tsparticles-slim@2.12.0/tsparticles.slim.bundle.min.js"></script>
+</head>
+
+<body>
+   <!-- Counter function of the 4 segments -->
+   <script>
+      document.addEventListener("DOMContentLoaded", function () {
+         const counters = document.querySelectorAll(".odometer");
+
+         // Find the maximum number among all counters
+         let max = 0;
+         counters.forEach(counter => {
+            const value = parseInt(counter.getAttribute("data-count"));
+            if (value > max) max = value;
+         });
+
+         // Set a total animation duration (in milliseconds)
+         const totalDuration = 4000; // 3 seconds
+
+         counters.forEach(counter => {
+            const target = parseInt(counter.getAttribute("data-count"));
+            const increment = target / (totalDuration / 16); // Assuming ~60 FPS
+
+            let current = 0;
+            const updateCounter = () => {
+                  current += increment;
+                  if (current >= target) {
+                     counter.innerText = target;
+                     return;
+                  }
+                  counter.innerText = Math.floor(current);
+                  requestAnimationFrame(updateCounter);
+            };
+
+            updateCounter();
+         });
+      });
+   </script>
+
+
+   <!-- Floating WhatsApp Button -->
+   <a href="https://wa.me/+8801747107767" target="_blank" rel="noopener noreferrer" class="whatsapp-float" title="Chat on WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+   </a>
+
+   <!-- Preloader Area Start -->
+   <div class="preloader">
+      <svg viewBox="0 0 1000 1000" preserveAspectRatio="none">
+         <path id="preloaderSvg" d="M0,1005S175,995,500,995s500,5,500,5V0H0Z"></path>
+      </svg>
+
+      <div class="preloader-heading">
+         <div class="load-text">
+            <span>L</span>
+            <span>o</span>
+            <span>a</span>
+            <span>d</span>
+            <span>i</span>
+            <span>n</span>
+            <span>g</span>
+         </div>
+      </div>
+   </div>
+   <!-- Preloader Area End -->
+
+   <!-- start: Back To Top -->
+   <div class="progress-wrap" id="scrollUp">
+      <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+         <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+      </svg>
+   </div>
+   <!-- end: Back To Top -->
+
+   <!-- HEADER START -->
+   <header class="tj-header-area header-absolute">
+      <div class="container">
+         <div class="row">
+            <div class="col-12 d-flex flex-wrap align-items-center">
+               <div class="logo-box">
+                  <a href="index.html">
+                     <!--img src="assets/img/logo/logo.png" alt="" /-->
+                     <img src="assets/img/logo/Tota Logo.png" alt="" />
+                  </a>
+               </div>
+
+               <div class="header-info-list d-none d-md-inline-block">
+                  <ul class="ul-reset">
+                     <li><a href="mailto:touhidulislam@iut-dhaka.edu">touhidulislam@iut-dhaka.edu</a></li>
+                  </ul>
+               </div>
+               <div class="header-menu">
+                  <nav>
+                     <ul>
+                        <li><a href="#about-me">About Me</a></li>
+                        <li><a href="#resume-section">Resume</a></li>
+                        <li><a href="#experience-section">Experience</a></li>
+                        <li><a href="#works-section">Projects</a></li>
+                        <li><a href="#skills-section">Skills</a></li>
+                        <li><a href="#contact-section">Contact</a></li>
+                     </ul>
+                  </nav>
+               </div>
+               <div class="header-button">
+                  <!--a href="#" class="btn tj-btn-primary">Hire me!</a-->
+                  <span class="availability-badge available"><span class="avail-dot"></span> Open to Work</span>
+                  <a href="assets/files/Touhidul Islam CV.pdf" class="btn tj-btn-primary" target="_blank" rel="noopener noreferrer">View CV <i class="flaticon-search"></i></a>
+               </div>
+               <div class="menu-bar d-lg-none">
+                  <button>
+                     <span></span>
+                     <span></span>
+                     <span></span>
+                     <span></span>
+                  </button>
+               </div>
+            </div>
+         </div>
+      </div>
+   </header>
+   <header class="tj-header-area header-2 header-sticky sticky-out">
+      <div class="container">
+         <div class="row">
+            <div class="col-12 d-flex flex-wrap align-items-center">
+               <div class="logo-box">
+                  <a href="index.html">
+                     <!--img src="assets/img/logo/logo.png" alt="" /-->
+                     <img src="assets/img/logo/Tota Logo.png" alt="" />
+                  </a>
+               </div>
+
+               <div class="header-info-list d-none d-md-inline-block">
+                  <ul class="ul-reset">
+                     <li><a href="mailto:touhidulislam@iut-dhaka.edu">touhidulislam@iut-dhaka.edu</a></li>
+                  </ul>
+               </div>
+
+               <div class="header-menu">
+                  <nav>
+                     <ul>
+                        <li><a href="#about-me">About Me</a></li>
+                        <li><a href="#resume-section">Resume</a></li>
+                        <li><a href="#experience-section">Experience</a></li>
+                        <li><a href="#works-section">Projects</a></li>
+                        <li><a href="#skills-section">Skills</a></li>
+                        <li><a href="#contact-section">Contact</a></li>
+                     </ul>
+                  </nav>
+               </div>
+
+               <div class="header-button">
+                  <span class="availability-badge available"><span class="avail-dot"></span> Open to Work</span>
+                  <a href="assets/files/Touhidul Islam CV.pdf" class="btn tj-btn-primary" target="_blank" rel="noopener noreferrer">View CV <i class="flaticon-search"></i></a>
+               </div>
+
+               <div class="menu-bar d-lg-none">
+                  <button>
+                     <span></span>
+                     <span></span>
+                     <span></span>
+                     <span></span>
+                  </button>
+               </div>
+            </div>
+         </div>
+      </div>
+   </header>
+   <!-- HEADER END -->
+
+   <main class="site-content" id="about-me">
+      <!-- HERO SECTION START -->
+      <section class="hero-section d-flex align-items-center" id="intro">
+         <div id="hero-particles"></div>
+         <div class="intro_text">
+            <svg viewBox="0 0 1320 300">
+               <text x="50%" Y="50%" text-anchor="middle">TOTA</text>
+            </svg>
+         </div>
+         <div class="container">
+            <div class="row align-items-center">
+               <div class="col-md-6">
+                  <div class="hero-content-box">
+                     <div class="qotd-box" id="qotdBox">
+                        <span class="qotd-icon">💬</span>
+                        <div class="qotd-content">
+                           <p class="qotd-text" id="qotdText"></p>
+                           <span class="qotd-author" id="qotdAuthor"></span>
+                        </div>
+                     </div>
+                     <span class="hero-sub-title">Hi, I am Touhid</span>
+                     <!--h1 class="hero-title">Web Developer +<br />UX Designer</h1-->
+                     <h1 class="hero-title">Data Science Graduate +<br /><span class="typewriter" id="typewriter"></span><span class="typewriter-cursor">|</span></h1>
+                     <div class="hero-image-box d-md-none text-center">
+                        <!--img src="assets/img/hero/me.png" alt="" /-->
+                        <img src="assets/img/hero/Touhid Photo 2.png" alt="" />
+                       
+                     </div>
+
+                     <!--p class="lead">
+                        I break down complex user experinece problems to create integritiy focussed solutions that
+                        connect billions of people
+                     </p-->
+                     <p>
+                        Master's student in Data Science with a Electrical Engineering background, 
+                        focused on building impactful solutions through Python, machine learning, web engineering, and analytics. 
+                        I enjoy turning complex problems into practical, user-focused systems that deliver measurable value. 
+                        I believe one day I'll travel the whole world
+                     </p>
+                     <div class="button-box d-flex flex-wrap align-items-center">
+                        <!--a href="#" class="btn tj-btn-secondary">Download CV <i class="flaticon-download"></i></a-->
+                        <ul class="ul-reset social-icons">
+                           <li>
+                              <a href="https://fzn011.github.io/portfolio/"><i class="fa-light fa-basketball" target="_blank" rel="noopener noreferrer"></i></a>
+                           </li>
+                           <li>
+                              <a href="https://www.linkedin.com/in/touhidul-islam-eee-iut/" target="_blank" rel="noopener noreferrer""><i class="fa-brands fa-linkedin-in"></i></a>
+                           </li>
+                           <li>
+                              <a href="https://github.com/touhidulislam1999" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
+                           </li>
+                           <li>
+                              <a href="https://www.facebook.com/touhidul.14.11.99" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i></a>
+                           </li>
+                           <li>
+                              <a href="https://www.youtube.com/@TouhidulIslam" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i></a>
+                           </li>
+                           <li>
+                              <a href="https://www.instagram.com/touhidul_tota/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-md-6 d-none d-md-block">
+                  <div class="hero-image-box text-center">
+                     <img src="assets/img/hero/Touhid Photo 2.png" alt="" />
+                     <!--img src="assets/img/hero/me.png" alt="" /-->
+                  </div>
+               </div>
+            </div>
+            <div class="funfact-area">
+               <div class="row">
+                  <div class="col-6 col-lg-3">
+                     <div class="funfact-item d-flex flex-column flex-sm-row flex-wrap align-items-center">
+                        <div class="number"><span class="odometer" data-count="2">0</span>+</div>
+                        <div class="text">Years of <br />Experience</div>
+                     </div>
+                  </div>
+                  <div class="col-6 col-lg-3">
+                     <div class="funfact-item d-flex flex-column flex-sm-row flex-wrap align-items-center">
+                        <div class="number"><span class="odometer" data-count="47">0</span>+</div>
+                        <div class="text">Projects <br />Completed</div>
+                     </div>
+                  </div>
+                  <div class="col-6 col-lg-3">
+                     <div class="funfact-item d-flex flex-column flex-sm-row flex-wrap align-items-center">
+                        <div class="number"><span class="odometer" data-count="5">0</span>+</div>
+                        <div class="text">Projects <br />On going</div>
+                     </div>
+                  </div>
+                  <div class="col-6 col-lg-3">
+                     <div class="funfact-item d-flex flex-column flex-sm-row flex-wrap align-items-center">
+                        <div class="number"><span class="odometer" data-count="37">0</span>+</div>
+                        <div class="text">GitHub <br />Contributions</div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- HERO SECTION END -->
+      
+      <!-- RESUME SECTION START -->
+      <section class="resume-section" id="resume-section">
+         <div class="container">
+            <div class="row justify-content-center">
+               <div class="col-lg-8 col-md-10">
+                  <div class="section-header text-center wow fadeInUp" data-wow-delay=".3s">
+                     <h2 class="section-title"><i class="flaticon-graduation-cap"></i> My Education</h2>
+                  </div>
+
+                  <div class="education-timeline">
+                     <!-- Masters -->
+                     <div class="edu-link">
+                        <div class="education-card wow fadeInUp" data-wow-delay=".4s">
+                           <div class="edu-marker"></div>
+                           <div class="edu-content">
+                              <span class="edu-time">January 2026 - Present</span>
+                              <h3 class="edu-title">Master in Data Science</h3>
+                              <div class="edu-institute"><i class="fa-light fa-building-columns"></i> <a href="https://www.gre.ac.uk/" target="_blank" rel="noopener noreferrer">University of Greenwich</a></div>
+                           </div>
+                        </div>
+                     </div>
+
+                     <!-- IUT -->
+                     <div class="edu-link">
+                        <div class="education-card wow fadeInUp" data-wow-delay=".5s">
+                           <div class="edu-marker"></div>
+                           <div class="edu-content">
+                              <span class="edu-time">2020 - 2024</span>
+                              <h3 class="edu-title">Bachelor of Science in Electrical & Electronic Engineering</h3>
+                              <div class="edu-institute"><i class="fa-light fa-building-columns"></i> <a href="https://www.iutoic-dhaka.edu/" target="_blank" rel="noopener noreferrer">Islamic University of Technology</a></div>
+                           </div>
+                        </div>
+                     </div>
+
+                     <!-- Adamjee Cantonment College -->
+                     <div class="edu-link">
+                        <div class="education-card wow fadeInUp" data-wow-delay=".5s">
+                           <div class="edu-marker"></div>
+                           <div class="edu-content">
+                              <span class="edu-time">2017 - 2019</span>
+                              <h3 class="edu-title">Higher School Certificate</h3>
+                              <div class="edu-institute"><i class="fa-light fa-building-columns"></i> <a href="https://acc.edu.bd/" target="_blank" rel="noopener noreferrer">Adamjee Cantonment College</a></div>
+                        </div>
+                     </div>
+
+                     <!-- Adamjee Cantonment Public School -->
+                     <div class="edu-link">
+                        <div class="education-card wow fadeInUp" data-wow-delay=".6s">
+                           <div class="edu-marker"></div>
+                           <div class="edu-content">
+                              <span class="edu-time">2015 - 2017</span>
+                              <h3 class="edu-title">Secondary School Certificate</h3>
+                              <div class="edu-institute"><i class="fa-light fa-building-columns"></i> <a href="https://www.acps.edu.bd/" target="_blank" rel="noopener noreferrer">Adamjee Cantonment Public School</a></div>
+                     </div>
+                  </div>
+
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- RESUME SECTION END -->
+
+      <!-- EXPERIENCE SECTION START -->
+      <section class="experience-section" id="experience-section">
+         <div class="container">
+            <div class="row">
+               <div class="col-md-12">
+                  <div class="section-header text-center">
+                     <h2 class="section-title wow fadeInUp" data-wow-delay=".3s"><i class="flaticon-recommendation"></i> My Experience</h2>
+                  </div>
+               </div>
+            </div>
+
+            <div class="row justify-content-center">
+               <div class="col-lg-10">
+
+                  <!-- Company 1 => Grameenphone -->
+                  <a href="https://www.grameenphone.org/" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: inherit;">
+                     <div class="experience-company-card wow fadeInUp" data-wow-delay=".4s">
+                        <div class="experience-company-header">
+                           <div class="experience-role-info">
+                              <h3 class="experience-role-title">Junior Data Engineer</h3>
+                              <div class="experience-company-name">Grameenphone</div>
+                           </div>
+                           <div class="experience-duration">
+                              <span class="experience-time">2025 - 2026</span>
+                           </div>
+                        </div>
+                     </div>
+                  </a>
+
+                  <!-- Experience Details Box -->
+                  <div class="experience-details-box wow fadeInUp" data-wow-delay=".5s">
+                     <ul class="experience-bullet-list">
+                        <li>Automated daily data ingestion workflows using Python and SQL, reducing manual reporting effort.</li>
+                        <li>Helped design and maintain data warehouse tables used by business intelligence and analytics teams.</li>
+                        <li>Processed large datasets using Apache Spark and Hadoop for customer behaviour and network usage analysis.</li>
+                        <li>Implemented data validation checks to improve the accuracy and consistency of subscriber data.</li>
+                        <li>Worked with data analysts, data scientists and business stakeholders to turn their requirements into data solutions.</li>
+                     </ul>
+                  </div>
+                  <!-- Company 2 => Uddokta Pay -->
+                  <a href="https://uddoktapay.com/" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: inherit;">
+                     <div class="experience-company-card wow fadeInUp" data-wow-delay=".4s">
+                        <div class="experience-company-header">
+                           <div class="experience-role-info">
+                              <h3 class="experience-role-title">Junior Developer</h3>
+                              <div class="experience-company-name">Uddokta Pay</div>
+                           </div>
+                           <div class="experience-duration">
+                              <span class="experience-time">2024 - 2025</span>
+                           </div>
+                        </div>
+                     </div>
+                  </a>
+
+                  <!-- Experience Details Box -->
+                  <div class="experience-details-box wow fadeInUp" data-wow-delay=".5s">
+                     <ul class="experience-bullet-list">
+                        <li>Collaborated with cross-functional teams to ensure the Uddokta Pay platform met client expectations and was delivered on schedule.</li>
+                        <li>Collaborated with <b>30+</b> companies to integrate and deliver high-quality digital payment solutions.</li>
+                        <li>Participated in code reviews and provided constructive feedback to improve code quality and maintainability.</li>
+                        <li>Demonstrated punctuality, discipline, and a proactive attitude, consistently meeting deadlines and contributing to team discussions.</li>
+                     </ul>
+                  </div>
+
+               </div>
+               
+            </div>
+         </div>
+      </section>
+      <!-- EXPERIENCE SECTION END -->
+
+      
+
+      <!-- PORTFOLIO SECTION START -->
+      <section class="portfolio-section" id="works-section">
+         <div class="container">
+            <div class="row">
+               <div class="col-md-12">
+                  <div class="section-header text-center">
+                     <h2 class="section-title wow fadeInUp" data-wow-delay=".3s">Featured Projects</h2>
+                     <p class="wow fadeInUp" data-wow-delay=".4s">
+                        <br>For more projects, explore my GitHub repositories.
+                     </p>
+                  </div>
+               </div>
+            </div>
+
+            <div class="row">
+               <div class="col-md-12">
+                  <div class="portfolio-filter text-center wow fadeInUp" data-wow-delay=".5s">
+                     <div class="button-group filter-button-group">
+                        <button data-filter="*" class="active">All</button>
+                        <button data-filter=".aiml">ML/AI</button>
+                        <button data-filter=".com">Computer Architecture</button>
+                        <button data-filter=".web">Web Development</button>
+                        <button data-filter=".research">Research</button>
+                        <div class="active-bg"></div>
+                     </div>
+                  </div>
+
+                  <div class="projects-matrix-wrap wow fadeInUp" data-wow-delay=".6s">
+                     <table class="projects-matrix">
+                        <thead>
+                           <tr>
+                              <th>Project</th>
+                              <th>Domain</th>
+                              <th>Stack</th>
+                              <th>Result</th>
+                              <th>Link</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr class="matrix-row com">
+                              <td>
+                                 <strong>Simple as possible, SAP - 01</strong>
+                                 <details>
+                                    <summary>Details</summary>
+                                    This project showcases the fundamental workings of a computer, including a processing unit, control unit, and memory unit, built using discrete components.
+                                 </details>
+                              </td>
+                              <td>Computer Architect Engineering</td>
+                              <td>Proteus</td>
+                              <td>Showing fundamental workings of a computer and how it reponds in every clock cycle</td>
+                              <td>
+                                 <div class="matrix-link-group">
+                                    <a href="https://github.com/touhidulislam1999/Simple-As-Possible-SAP-8-bit-computer-using-Proteus" target="_blank" rel="noopener noreferrer" class="portfolio-cta">GitHub</a>
+                                    <button data-mfp-src="#portfolio-comp-arch" class="portfolio-cta secondary modal-popup">Case Study</button>
+                                 </div>
+                              </td>
+                           </tr>
+
+                           <tr class="matrix-row research">
+                              <td>
+                                 <strong>Deep Learning-Based Diagnostic Framework for Colorectal Cancer Using Histopathological Images</strong>
+                                 <details>
+                                    <summary>Details</summary>
+                                    Built a diagnostic framework employing sophisticated pre-processing and the MobileNetV2 model to classify colorectal cancer from histopathology pictures with 99.95% accuracy on the LC25000 dataset.
+                                 </details>
+                              </td>
+                              <td>Research</td>
+                              <td>YOLOv8, MobileNetV2, Python</td>
+                              <td><strong>99.95% accuracy</strong> on the LC25000 dataset</td>
+                              <td>
+                                 <div class="matrix-link-group">
+                                    <a href="https://ieeexplore.ieee.org/document/10920717" target="_blank" rel="noopener noreferrer" class="portfolio-cta">Paper</a>
+                                    
+                                 </div>
+                              </td>
+                           </tr>
+
+                           <tr class="matrix-row research, aiml">
+                              <td>
+                                 <strong>Pretrained Convolution Networks for Brain MRI: Tumor Detection and Classification</strong>
+                                 <details>
+                                    <summary>Details</summary>
+                                    This research investigates the effectiveness of five deep learning architectures, MobileNetV2, DenseNet121, InceptionV3, VGG-16 and ResNet-50, in detecting and classifying brain tumors using MRI images.
+                                 </details>
+                              </td>
+                              <td>Research & AI / ML</td>
+                              <td>Python, Scikit-learn, Pandas, matplotlib, MobileNetV2, DenseNet121, InceptionV3, VGG-16, ResNet-50</td>
+                              <td>MobileNetV2 and DenseNet121 achieved the highest binary classification accuracy of <strong>98.86%</strong>, 
+                                 while DenseNet121 achieved <strong>88.08%</strong> in tumor typing and MobileNetV2 achieved <strong>87.95%</strong> in four-class classification</td>
+                              <td>
+                                 <div class="matrix-link-group">
+                                    <a href="https://github.com/touhidulislam1999/Pretrained-Convolutional-Networks-for-Brain-MRI-Tumor-Detection-and-Classification" target="_blank" rel="noopener noreferrer" class="portfolio-cta">GitHub</a>
+                                    <button data-mfp-src="#portfolio-research" class="portfolio-cta secondary modal-popup">Case Study</button>
+                                 </div>
+                              </td>
+                           </tr>
+
+                           <tr class="matrix-row aiml">
+                              <td>
+                                 <strong>EPL Match Predictor using Machine Learning</strong>
+                                 <details>
+                                    <summary>Details</summary>
+                                    A machine learning project that predicts Premier League football match 
+                                    outcomes using historical performance data and statistical analysis.
+                                 </details>
+                              </td>
+                              <td>AI / Sports Analytics</td>
+                              <td>Python, Scikit-learn, Web Scraping</td>
+                              <td>Full tournament intelligence workflow with simulation-based forecasting</td>
+                              <td>
+                                 <div class="matrix-link-group">
+                                    <a href="https://github.com/Snap0dragon/PL-Match-Prediction" target="_blank" rel="noopener noreferrer" class="portfolio-cta">GitHub</a>
+                                    <button data-mfp-src="#portfolio-epl" class="portfolio-cta secondary modal-popup">Case Study</button>
+                                 </div>
+                              </td>
+                           </tr>
+
+                           <tr class="matrix-row web">
+                              <td>
+                                 <strong>Payment Integration</strong>
+                                 <details>
+                                    <summary>Details</summary>
+                                    A web-based demo payment integration solution with seamless user experience and robust security features.
+                                 </details>
+                              </td>
+                              <td>Web Development</td>
+                              <td>Google Apps Script, JS, HTML5, CSS3, OTP Auth, FinTech</td>
+                              <td>A simulated card payment gateway featuring OTP authentication, 
+                                 CAPTCHA verification, automated balance management and email 
+                                 receipts using Google Apps Script.</td>
+                              <td>
+                                 <div class="matrix-link-group">
+                                    <a href="https://github.com/touhidulislam1999/Card-Payment-Get-Way-using-Google-Apps-Script" target="_blank" rel="noopener noreferrer" class="portfolio-cta">GitHub</a>
+                                    <button data-mfp-src="#portfolio-payment" class="portfolio-cta secondary modal-popup">Case Study</button>
+                                 </div>
+                              </td>
+                           </tr>
+
+                           <tr class="matrix-row web">
+                              <td>
+                                 <strong>Login page setup using Mechanical Animation</strong>
+                                 <details>
+                                    <summary>Details</summary>
+                                    An interactive login interface featuring mechanical animations, dynamic visual 
+                                    feedback, and engaging user interactions using HTML, CSS, JavaScript, and GSAP.
+                                 </details>
+                              </td>
+                              <td>Web Development</td>
+                              <td>HTML, CSS, JavaScript</td>
+                              <td>Creative login interface with mechanical animations</td>
+                              <td>
+                                 <div class="matrix-link-group">
+                                    <a href="https://github.com/touhidulislam1999/Log-in-Page-Setup-with-Tempting-Mechanical-Animation-using-JS-HTML-CSS" target="_blank" rel="noopener noreferrer" class="portfolio-cta">GitHub</a>
+                                    <button data-mfp-src="#portfolio-login" class="portfolio-cta secondary modal-popup">Case Study</button>
+                                 </div>
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- PORTFOLIO SECTION END -->
+
+      <!-- start: Portfolio Popup -->
+      
+      <!--SAP-->
+
+      <div id="portfolio-comp-arch" class="popup_content_area zoom-anim-dialog mfp-hide">
+         <div class="popup_modal_img">
+            <img src="./assets/img/portfolio/SAP/SAP 2nd Cover.png" alt="" />
+         </div>
+         <div class="popup_modal_content">
+            <div class="portfolio_info">
+               <div class="portfolio_info_text">
+                  <h2 class="title">SAP</h2>
+                  <div class="desc">
+                     <p>
+                        An 8-bit Simple-As-Possible (SAP-1) computer designed and simulated in Proteus using fundamental digital logic components. The project explores how a computer processes data, performs arithmetic operations, and executes machine-level instructions through a custom-built hardware architecture.
+                     </p>
+                  </div>
+                  <a href="https://github.com/touhidulislam1999/Simple-As-Possible-SAP-8-bit-computer-using-Proteus" target="_blank" class="btn tj-btn-primary">View on Github<i class="fal fa-arrow-right"></i></a>
+               </div>
+               <div class="portfolio_info_items">
+                  <div class="info_item">
+                     <div class="key">Category</div>
+                     <div class="value">Computer Architecture</div>
+                  </div>
+                  <div class="info_item">
+                     <div class="key">Submitted to</div>
+                     <div class="value">University Project</div>
+                  </div>
+                  <div class="info_item">
+                     <div class="key">Start Date</div>
+                     <div class="value">September, 2021</div>
+                  </div>
+                  <div class="info_item">
+                     <div class="key">Duration</div>
+                     <div class="value">3 Months</div>
+                  </div>
+               </div>
+            </div>
+
+            <div class="portfolio_gallery owl-carousel">
+               <div class="gallery_item">
+                  <img src="./assets/img/portfolio/SAP/SAP 01.png" alt="" />
+               </div>
+               <div class="gallery_item">
+                  <img src="./assets/img/portfolio/SAP/SAP 02.png" alt="" />
+               </div>
+               <div class="gallery_item">
+                  <img src="./assets/img/portfolio/SAP/SAP 03.png" alt="" />
+               </div>
+               <div class="gallery_item">
+                  <img src="./assets/img/portfolio/SAP/SAP 04.png" alt="" />
+               </div>
+            </div>
+
+            <div class="portfolio_description">
+               <h2 class="title">Project Description</h2>
+               <div class="desc">
+                  <p>
+                     The Simple-As-Possible (SAP-1) Computer is an 8-bit computer architecture designed and 
+                     simulated using Proteus 8 Professional. Built with digital logic circuits, registers, 
+                     memory, and an arithmetic logic unit (ALU), it supports five basic instructions: 
+                     LDA, ADD, SUB, OUT, and HLT. The project demonstrates fundamental computer architecture, 
+                     instruction execution, and hardware-level computing without a conventional microprocessor.
+                  </p>
+               </div>
+            </div>
+
+            <div class="portfolio_story_approach">
+               <div class="portfolio_approach">
+                  <div class="approach_title">
+                     <h4 class="title">APPROACH</h4>
+                  </div>
+                  <div class="approach_content">
+                     <p>
+                        The project follows a modular hardware design approach, connecting individual components 
+                        through a common 8-bit data bus. A dedicated control unit manages the fetch, decode, and 
+                        execute cycles, while clock and timing circuits ensure synchronized operations. 
+                        The entire architecture is implemented and simulated in Proteus, emphasizing modularity, 
+                        efficient data flow, and the fundamental principles of digital computing.
+                     </p>
+                  </div>
+               </div>
+            </div>
+
+            <div class="portfolio_navigation"></div>
+         </div>
+      </div>
+      <!--SAP Ends-->
+
+      <!--Tumor Detection-->
+
+      <div id="portfolio-research" class="popup_content_area zoom-anim-dialog mfp-hide">
+         <div class="popup_modal_img">
+            <img src="./assets/img/portfolio/Tumor/Tumor Cover.png" alt="" />
+         </div>
+         <div class="popup_modal_content">
+            <div class="portfolio_info">
+               <div class="portfolio_info_text">
+                  <h2 class="title">Pretrained Convolution Networks for Brain MRI: Tumor Detection and Classification</h2>
+                  <div class="desc">
+                     <p>
+                        The study employs transfer learning with ImageNet-pretrained models across three classification tasks: binary tumor detection, 
+                        three-class tumor identification and four-class classification involving glioma, meningioma, pituitary tumor and no-tumor images.
+                     </p>
+                  </div>
+                  <a href="https://github.com/touhidulislam1999/Pretrained-Convolutional-Networks-for-Brain-MRI-Tumor-Detection-and-Classification" target="_blank" class="btn tj-btn-primary">View on Github<i class="fal fa-arrow-right"></i></a>
+               </div>
+               <div class="portfolio_info_items">
+                  <div class="info_item">
+                     <div class="key">Category</div>
+                     <div class="value">Research & AI/ML</div>
+                  </div>
+                  <div class="info_item">
+                     <div class="key">Submitted to</div>
+                     <div class="value">University Project</div>
+                  </div>
+                  <div class="info_item">
+                     <div class="key">Start Date</div>
+                     <div class="value">May 12, 2026</div>
+                  </div>
+                  <div class="info_item">
+                     <div class="key">Duration</div>
+                     <div class="value">8 Months</div>
+                  </div>
+               </div>
+            </div>
+
+            <div class="portfolio_gallery owl-carousel">
+               <div class="gallery_item">
+                  <img src="./assets/img/portfolio/Tumor/Tumor 01.png" alt="" />
+               </div>
+               <div class="gallery_item">
+                  <img src="./assets/img/portfolio/Tumor/Tumor 02.png" alt="" />
+               </div>
+               <div class="gallery_item">
+                  <img src="./assets/img/portfolio/Tumor/Tumor 03.png" alt="" />
+               </div>
+               <div class="gallery_item">
+                  <img src="./assets/img/portfolio/Tumor/Tumor 04.png" alt="" />
+               </div>
+            </div>
+
+            <div class="portfolio_description">
+               <h2 class="title">Project Description</h2>
+               <div class="desc">
+                  <p>
+                     An AI-driven medical imaging research project investigating the effectiveness 
+                     of deep learning in brain tumor detection and classification. By leveraging 
+                     transfer learning and five advanced CNN architectures, the study evaluates 
+                     binary and multiclass classification of brain MRI images, achieving an impressive 
+                    <strong>98.86%</strong> validation accuracy in tumor detection. This research highlights the 
+                     potential of artificial intelligence to enhance computer-assisted medical diagnosis, 
+                     reduce classification errors and support more reliable clinical decision-making.
+                  </p>
+               </div>
+            </div>
+
+            <div class="portfolio_story_approach">
+               <div class="portfolio_approach">
+                  <div class="approach_title">
+                     <h4 class="title">APPROACH</h4>
+                  </div>
+                  <div class="approach_content">
+                     <p>
+                        Model performance was evaluated using accuracy, precision, recall, specificity, 
+                        macro F1-score and confusion matrices. MobileNetV2 and DenseNet121 achieved the 
+                        highest binary classification accuracy of 98.86%, while DenseNet121 achieved <strong>88.08%</strong> 
+                        in tumor typing and MobileNetV2 achieved 87.95% in four-class classification.
+                        The research highlights the potential of deep learning in computer-assisted 
+                        medical image analysis while identifying opportunities for improving classification 
+                        accuracy and generalisation through independent clinical validation.
+                     </p>
+                  </div>
+               </div>
+            </div>
+
+            <div class="portfolio_navigation"></div>
+         </div>
+      </div>
+      <!--Tumor Detection Ends-->
+      
+      <!--EPL Match Predictor-->
+      <div id="portfolio-epl" class="popup_content_area zoom-anim-dialog mfp-hide">
+         <div class="popup_modal_img">
+            <img src="./assets/img/portfolio/EPL/EPL Cover.png" alt=""/>
+         </div>
+         <div class="popup_modal_content">
+            <div class="portfolio_info">
+               <div class="portfolio_info_text">
+                  <h2 class="title">EPL Match Predictor</h2>
+                  <div class="desc">
+                     <p>
+                        A data-driven football match prediction system that combines 
+                        web scraping, statistical analysis, and machine learning to 
+                        predict Premier League match outcomes. The project uses 
+                        historical match data from the 2020–2023 seasons to identify 
+                        performance patterns and generate predictions.
+                     </p>
+                  </div>
+                  <a href="https://github.com/Snap0dragon/PL-Match-Prediction" target="_blank" class="btn tj-btn-primary">View on Github<i class="fal fa-arrow-right"></i></a>
+               </div>
+               <div class="portfolio_info_items">
+                  <div class="info_item"><div class="key">Category</div><div class="value">AI / Sports Analytics</div></div>
+                  <div class="info_item"><div class="key">Core Stack</div><div class="value">Python, scikit-learn, Web Scraping</div></div>
+                  <div class="info_item"><div class="key">Official Mode Gate</div><div class="value">20 teams, 380 fixtures, 520 players validation</div></div>
+                  <div class="info_item"><div class="key">Highlights</div><div class="value">Match predictor, tournament simulator, awards forecasting</div></div>
+               </div>
+            </div>
+
+            
+
+            <div class="portfolio_description">
+               <h2 class="title">Project Description</h2>
+               <div class="desc">
+                  <p>
+                     This project extends traditional match prediction into a 
+                     complete tournament intelligence workflow. It integrates 
+                     historical data, team-strength features, official tournament 
+                     constraints, repeated simulation for uncertainty estimation, 
+                     and explainable reporting layers suitable for advanced analytics storytelling.
+                  </p>
+               </div>
+            </div>
+
+            <div class="portfolio_story_approach">
+               <div class="portfolio_approach">
+                  <div class="approach_title"><h4 class="title">APPROACH</h4></div>
+                  <div class="approach_content">
+                     <p>
+                        The development process began with collecting historical 
+                        Premier League match statistics from FBref using Python, 
+                        Requests, and BeautifulSoup. The extracted data was cleaned, 
+                        structured, and analysed to identify relevant performance 
+                        indicators. A machine learning model was then trained using 
+                        historical match data and evaluated to assess its predictive 
+                        capabilities. The overall approach focused on building a 
+                        complete data science pipeline, from automated data acquisition 
+                        to match outcome prediction.
+                     </p>
+                  </div>
+               </div>
+            </div>
+            <div class="portfolio_navigation"></div>
+         </div>
+      </div>
+      <!--EPL Match Predictor Ends-->
+
+      <!--Payment-->
+      <div id="portfolio-payment" class="popup_content_area zoom-anim-dialog mfp-hide">
+         <div class="popup_modal_img">
+            <img src="./assets/img/portfolio/Payment/Payment Cover.png" alt="Payment landing page" />
+         </div>
+         <div class="popup_modal_content">
+            <div class="portfolio_info">
+               <div class="portfolio_info_text">
+                  <h2 class="title">Payment Integration</h2>
+                  <div class="desc">
+                     <p>
+                        A web-based card payment simulation system developed using Google Apps Script 
+                        and Google Sheets. The project incorporates card validation, email-based OTP 
+                        authentication, mathematical CAPTCHA verification, balance management and 
+                        automated transaction receipts to replicate the functionality of a digital 
+                        payment gateway.
+                     </p>
+                  </div>
+                  <a href="https://github.com/touhidulislam1999/Card-Payment-Get-Way-using-Google-Apps-Script" target="_blank" class="btn tj-btn-primary">View on Github<i class="fal fa-arrow-right"></i></a>
+               </div>
+               <div class="portfolio_info_items">
+                  <div class="info_item"><div class="key">Category</div><div class="value">Web Development</div></div>
+                  <div class="info_item"><div class="key">Core Stack</div><div class="value">Google Apps Script, Google Sheets, HTML, CSS, JavaScript</div></div>
+                  <div class="info_item"><div class="key">Key Strength</div><div class="value">CAPTCHA verification, OTP authentication</div></div>
+                  <div class="info_item"><div class="key">Duration</div><div class="value">3 Months</div></div>
+               </div>
+            </div>
+
+            <div class="portfolio_gallery owl-carousel">
+               <div class="gallery_item">
+                  <img src="./assets/img/portfolio/Payment/Payment 01.png" alt="" />
+               </div>
+               <div class="gallery_item">
+                  <img src="./assets/img/portfolio/Payment/Payment 02.png" alt="" />
+               </div>
+               <div class="gallery_item">
+                  <img src="./assets/img/portfolio/Payment/Payment 03.png" alt="" />
+               </div>
+               <div class="gallery_item">
+                  <img src="./assets/img/portfolio/Payment/Payment 04.png" alt="" />
+               </div>
+            </div>
+
+            <div class="portfolio_description">
+               <h2 class="title">Project Description</h2>
+               <div class="desc">
+                  <p>
+                     This project explores the development of a digital payment gateway 
+                     prototype by integrating front-end web technologies with Google Apps Script. 
+                     The system simulates card transactions through multiple verification stages, 
+                     including card detail validation, CAPTCHA challenges, OTP authentication and 
+                     balance verification. Google Sheets serves as the data storage platform, while 
+                     automated email services deliver verification codes and transaction receipts. 
+                     The project demonstrates the integration of web development, back-end automation, 
+                     authentication and transaction management within a unified platform.
+                  </p>
+               </div>
+            </div>
+
+            <div class="portfolio_story_approach">
+               <div class="portfolio_approach">
+                  <div class="approach_title"><h4 class="title">APPROACH</h4></div>
+                  <div class="approach_content">
+                     <p>
+                        The development process began with designing a responsive payment 
+                        interface using HTML, CSS and JavaScript. Google Apps Script was 
+                        used to implement the back-end logic, including card verification, 
+                        OTP generation, CAPTCHA validation and transaction processing. 
+                        Google Sheets was integrated to manage account balances, while 
+                        Google MailApp automated the delivery of verification codes and 
+                        payment receipts. SweetAlert2 was incorporated to provide interactive 
+                        notifications and real-time transaction feedback.
+                     </p>
+                  </div>
+               </div>
+            </div>
+
+            <div class="portfolio_navigation"></div>
+         </div>
+      </div>
+      <!--Payment Ends-->
+
+
+      <!--Login-->
+      
+      <div id="portfolio-login" class="popup_content_area zoom-anim-dialog mfp-hide">
+         <div class="popup_modal_img">
+            <img src="./assets/img/portfolio/Login/Login Cover.png" alt="" />
+         </div>
+         <div class="popup_modal_content">
+            <div class="portfolio_info">
+               <div class="portfolio_info_text">
+                  <h2 class="title">Login page setup using Mechanical Animation</h2>
+                  <div class="desc">
+                     <p>
+                        A creatively designed login interface that combines mechanical animations 
+                        with interactive web technologies. Featuring rotating gears, animated 
+                        mechanical hands, and dynamic input feedback, the project transforms a 
+                        conventional login page into an engaging and visually immersive user experience.
+                     </p>
+                  </div>
+                  <a href="https://github.com/touhidulislam1999/Log-in-Page-Setup-with-Tempting-Mechanical-Animation-using-JS-HTML-CSS" target="_blank" class="btn tj-btn-primary">View on Github <i class="fal fa-arrow-right"></i></a>
+               </div>
+               <div class="portfolio_info_items">
+                  <div class="info_item">
+                     <div class="key">Category</div>
+                     <div class="value">Web Development</div>
+                  </div>
+                  <div class="info_item">
+                     <div class="key">Submitted to</div>
+                     <div class="value">Personal Project</div>
+                  </div>
+                  <div class="info_item">
+                     <div class="key">Start Date</div>
+                     <div class="value">September 20, 2024</div>
+                  </div>
+                  <div class="info_item">
+                     <div class="key">Duration</div>
+                     <div class="value">7 Days</div>
+                  </div>
+               </div>
+            </div>
+
+            <div class="portfolio_gallery owl-carousel">
+               <div class="gallery_item">
+                  <img src="./assets/img/portfolio/Login/Login 01.png" alt="" />
+               </div>
+               <div class="gallery_item">
+                  <img src="./assets/img/portfolio/Login/Login 02.png" alt="" />
+               </div>
+               <div class="gallery_item">
+                  <img src="./assets/img/portfolio/Login/Login 03.png" alt="" />
+               </div>
+               <div class="gallery_item">
+                  <img src="./assets/img/portfolio/Login/Login 04.png" alt="" />
+               </div>
+            </div>
+
+            <div class="portfolio_description">
+               <h2 class="title">Project Description</h2>
+               <div class="desc">
+                  <p>
+                     This project explores the integration of creative animation and 
+                     modern front-end development to redefine the traditional login 
+                     experience. Developed using HTML5, CSS3, JavaScript, and GSAP, 
+                     the interface incorporates interconnected mechanical components, 
+                     animated transitions, interactive input fields, and real-time 
+                     validation feedback. The project demonstrates how motion design, 
+                     visual storytelling, and event-driven programming can enhance user 
+                     engagement while maintaining a functional and intuitive interface.
+                  </p>
+               </div>
+            </div>
+
+            <div class="portfolio_story_approach">
+               <div class="portfolio_approach">
+                  <div class="approach_title">
+                     <h4 class="title">APPROACH</h4>
+                  </div>
+                  <div class="approach_content">
+                     <p>
+                        The development approach focused on combining mechanical-inspired 
+                        visual design with event-driven programming. HTML and SVG were used 
+                        to construct the interface and mechanical components, while CSS 
+                        established the layout and visual appearance. JavaScript handled 
+                        user interactions, input validation, and animation triggers, with 
+                        GSAP enabling smooth, synchronised movements and transitions. 
+                        The primary objective was to establish a seamless connection between 
+                        user actions and animated responses, creating an engaging and 
+                        interactive front-end experience.
+                     </p>
+                  </div>
+               </div>
+            </div>
+
+            <div class="portfolio_navigation"></div>
+         </div>
+      </div>
+      <!--Login Ends-->
+
+      <!-- end: Portfolio Popup -->
+
+      
+
+      <!-- SKILLS SECTION START -->
+      <section class="skills-section" id="skills-section">
+         <div class="container">
+            <div class="row">
+               <div class="col-md-12">
+                  <div class="section-header text-center">
+                     <h2 class="section-title wow fadeInUp" data-wow-delay=".3s">My Skills</h2>
+                     
+                  </div>
+               </div>
+            </div>
+
+            <div class="row">
+               <div class="col-md-12">
+                  <div class="constellation-wrapper wow fadeInUp" data-wow-delay=".3s">
+                     <div id="skill-constellation"></div>
+                     <div class="constellation-tooltip" id="constellationTooltip"></div>
+                     <p class="constellation-hint"><i class="fa-light fa-hand-pointer"></i> Hover or drag nodes to explore skill connections</p>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- SKILLS SECTION END -->
+
+      <!-- GITHUB ACTIVITY SECTION START -->
+      <section class="github-activity-section" id="github-section">
+         <div class="container">
+            <div class="row">
+               <div class="col-md-12">
+                  <div class="section-header text-center">
+                     <h2 class="section-title wow fadeInUp" data-wow-delay=".3s"><i class="fa-brands fa-github"></i> GitHub Activity</h2>
+                     <p class="wow fadeInUp" data-wow-delay=".4s">
+                        My open-source contributions and development activity.
+                     </p>
+                  </div>
+               </div>
+            </div>
+
+            <div class="row justify-content-center">
+               <!-- Account: Touhidul Islam -->
+               <div class="col-lg-10 col-md-12">
+                  <div class="github-card wow fadeInUp" data-wow-delay=".5s">
+                     <div class="github-card-header">
+                        <div class="github-avatar">
+                           <img src="https://github.com/touhidulislam1999.png" alt="touhidulislam1999" />
+                        </div>
+                        <div class="github-info">
+                           <h3 class="github-username">touhidulislam1999</h3>
+                           <a href="https://github.com/touhidulislam1999" target="_blank" rel="noopener noreferrer" class="github-link">github.com/touhidulislam1999</a>
+                        </div>
+                        <a href="https://github.com/touhidulislam1999" target="_blank" rel="noopener noreferrer" class="btn tj-btn-primary github-visit-btn">Visit Profile <i class="fa-brands fa-github"></i></a>
+                     </div>
+                     <div class="github-graph">
+                        <img src="https://ghchart.rshah.org/8750f7/touhidulislam1999" alt="touhidulislam1999's GitHub Contribution Chart" />
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- GITHUB ACTIVITY SECTION END -->
+
+      <!-- CONTACT SECTION START -->
+      <section class="contact-section" id="contact-section">
+         <div class="container">
+            <div class="row">
+               <div class="col-lg-12 order-1 order-md-2">
+                  <div class="contact-info-list w-100">
+                     <ul class="ul-reset d-flex flex-column flex-md-row justify-content-between align-items-start text-start">
+                        
+                        <!-- Phone -->
+                        <li class="d-flex align-items-center position-relative wow fadeInRight m-3"
+                           data-wow-delay=".4s">
+                           <div class="icon-box me-2">
+                              <i class="flaticon-phone-call"></i>
+                           </div>
+                           <div class="text-box">
+                              <p class="mb-0">Phone</p>
+                              <a href="https://wa.me/+88017471077672" target="_blank" rel="noopener noreferrer">
+                                 +8801747107767
+                              </a>
+                           </div>
+                        </li>
+
+                        <!-- Email -->
+                        <li class="d-flex align-items-center position-relative wow fadeInRight m-3"
+                           data-wow-delay=".5s">
+                           <div class="icon-box me-2">
+                              <i class="flaticon-mail-inbox-app"></i>
+                           </div>
+                           <div class="text-box">
+                              <p class="mb-0">Email</p>
+                              <a href="mailto:touhidulislam@iut-dhaka.com">touhidulislam@iut-dhaka.com</a>
+                           </div>
+                        </li>
+
+                        <!-- Address -->
+                        <li class="d-flex align-items-center position-relative wow fadeInRight m-3"
+                           data-wow-delay=".6s">
+                           <div class="icon-box me-2">
+                              <i class="flaticon-location"></i>
+                           </div>
+                           <div class="text-box">
+                              <p class="mb-0">Address</p>
+                              <a href="https://www.google.com/maps/place/London,+United Kingdom" target="_blank" rel="noopener noreferrer">
+                                 London, United Kingdom
+                              </a>
+                           </div>
+                        </li>
+
+                     </ul>
+                  </div>
+               </div>
+            </div>
+
+            <!-- Interactive 3D Globe -->
+            <div class="row justify-content-center" style="margin-top: 50px; margin-bottom: 10px;">
+               <div class="col-lg-8 text-center">
+                  <div class="globe-wrapper wow fadeInUp" data-wow-delay=".5s">
+                     <div class="globe-label"><i class="fa-light fa-location-dot"></i> London, United Kingdom</div>
+                     <div id="globe-container"></div>
+                  </div>
+               </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="row justify-content-center" style="margin-top: 60px;">
+               <div class="col-lg-8">
+                  <div class="contact-form-box wow fadeInUp" data-wow-delay=".5s">
+                     <div class="section-header text-center">
+                        <h2 class="section-title">Send Me a Message</h2>
+                        <p>Have a question or want to work together? Drop a message below.</p>
+                     </div>
+                     <form id="contact-form" action="https://formspree.io/f/xpprpavd" method="POST">
+                        <input type="hidden" name="_subject" value="New message from Portfolio Website" />
+                        <input type="text" name="_gotcha" style="display:none" />
+                        <div class="row">
+                           <div class="col-md-6">
+                              <div class="form_group">
+                                 <input type="text" name="name" placeholder="Your Name" required />
+                              </div>
+                           </div>
+                           <div class="col-md-6">
+                              <div class="form_group">
+                                 <input type="email" name="email" placeholder="Your Email" required />
+                              </div>
+                           </div>
+                           <div class="col-md-12">
+                              <div class="form_group">
+                                 <input type="text" name="subject" placeholder="Subject" />
+                              </div>
+                           </div>
+                           <div class="col-md-12">
+                              <div class="form_group">
+                                 <textarea name="message" placeholder="Your Message" required></textarea>
+                              </div>
+                           </div>
+                           <div class="col-md-12 text-center">
+                              <div class="form_btn">
+                                 <button type="submit" class="btn tj-btn-primary">Send Message <i class="fal fa-paper-plane"></i></button>
+                              </div>
+                           </div>
+                        </div>
+                     </form>
+                  </div>
+               </div>
+            </div>
+
+         </div>
+      </section>
+      <!-- CONTACT SECTION END -->
+
+      <!-- BEGIN: Contact Form Success Modal Message -->
+      <div class="modal contact_modal" id="message_sent" tabindex="-1">
+         <div class="modal-dialog">
+            <div class="modal-content">
+               <div class="modal-header">
+                  <span class="modal-title"><strong>Message Sent Successfully</strong></span>
+                  <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close"><i
+                        class="fas fa-times"></i></button>
+               </div>
+               <div class="modal-body">
+                  <p>Thank you for contacting us. We will get back to you shortly.<br />Have a great day!</p>
+               </div>
+               <div class="modal-footer">
+                  <button type="button" class="btn" data-bs-dismiss="modal">Close</button>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- END: Contact Form Success Modal Message -->
+
+      <!-- BEGIN: Contact Form Fail Modal Message -->
+      <div class="modal contact_modal failed" id="message_fail" tabindex="-1">
+         <div class="modal-dialog">
+            <div class="modal-content">
+               <div class="modal-header">
+                  <span class="modal-title"><strong>Error</strong></span>
+                  <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close"><i
+                        class="fas fa-times"></i></button>
+               </div>
+               <div class="modal-body">
+                  <p>Oops! Something went wrong, please try again.</p>
+               </div>
+               <div class="modal-footer">
+                  <button type="button" class="btn" data-bs-dismiss="modal">Close</button>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- END: Contact Form Fail Modal Message End -->
+
+      <!-- Terminal Easter Egg (Press ~ to toggle) -->
+      <div class="terminal-overlay" id="terminalOverlay">
+         <div class="terminal-window">
+            <div class="terminal-header">
+               <div class="terminal-dots">
+                  <span class="dot red"></span>
+                  <span class="dot yellow"></span>
+                  <span class="dot green"></span>
+               </div>
+               <span class="terminal-title">touhid@portfolio:~</span>
+               <button class="terminal-close" id="terminalClose">&times;</button>
+            </div>
+            <div class="terminal-body" id="terminalBody">
+               <div class="terminal-output" id="terminalOutput">
+                  <p class="terminal-line">Welcome to Touhid's Terminal! Type <span class="cmd-highlight">help</span> for available commands.</p>
+               </div>
+               <div class="terminal-input-line">
+                  <span class="terminal-prompt">visitor@touhid:~$&nbsp;</span>
+                  <input type="text" class="terminal-input" id="terminalInput" autocomplete="off" spellcheck="false" autofocus />
+               </div>
+            </div>
+         </div>
+      </div>
+
+      <!-- AMA Chatbot -->
+      <div class="chatbot-widget" id="chatbotWidget">
+         <div class="chatbot-toggle" id="chatbotToggle" title="Chat with Tota">
+            <div class="tota-character">
+               <div class="tota-antenna"><div class="tota-antenna-ball"></div></div>
+               <div class="tota-head">
+                  <div class="tota-eyes">
+                     <div class="tota-eye left"><div class="tota-pupil"></div></div>
+                     <div class="tota-eye right"><div class="tota-pupil"></div></div>
+                  </div>
+                  <div class="tota-mouth"></div>
+               </div>
+               <div class="tota-body">
+                  <div class="tota-chest-light"></div>
+               </div>
+            </div>
+            <span class="chatbot-badge" id="chatbotBadge">Ask me!</span>
+         </div>
+         <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+               <div class="chatbot-header-info">
+                  <div class="chatbot-avatar"><i class="fa-light fa-robot"></i></div>
+                  <div>
+                     <h4 class="chatbot-name">tota <span class="tota-version">v2.0</span></h4>
+
+                     <span class="chatbot-status"><span class="status-dot"></span> <span id="totaStatusText">Online</span></span>
+                  </div>
+               </div>
+               <button class="chatbot-close" id="chatbotClose"><i class="fa-light fa-xmark"></i></button>
+            </div>
+            <div class="chatbot-messages" id="chatbotMessages">
+            </div>
+            <div class="chatbot-input-area">
+               <input type="text" class="chatbot-input" id="chatbotInput" placeholder="Ask Tota anything..." autocomplete="off" spellcheck="false" />
+               <button class="chatbot-send" id="chatbotSend"><i class="fa-light fa-paper-plane"></i></button>
+            </div>
+         </div>
+      </div>
+
+      <!-- Spotify Widget -->
+      <div class="spotify-widget" id="spotifyWidget">
+         <button class="spotify-toggle" id="spotifyToggle" title="Now Playing">
+            <i class="fa-brands fa-spotify"></i>
+         </button>
+         <div class="spotify-player" id="spotifyPlayer">
+            <iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/37i9dQZF1DXcBWIGoYBM5M?utm_source=generator&theme=0" width="300" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+         </div>
+      </div>
+   </main>
+
+   <!-- FOOTER AREA START -->
+   <footer class="tj-footer-area">
+      <div class="container">
+         <div class="row">
+            <div class="col-md-12 text-center">
+               <div class="footer-logo-box">
+                  <!--a href="#"><img src="assets/img/logo/logo.png" alt="" /></a-->
+                  <a href="#"><img src="assets/img/logo/Tota Logo.png" alt="" /></a>
+               </div>
+               <div class="footer-menu">
+                  <nav>
+                     <ul>
+                        <li><a href="#about-me">About Me</a></li>
+                        <li><a href="#resume-section">Education</a></li>
+                        <li><a href="#experience-section">Experience</a></li>
+                        <li><a href="#works-section">Projects</a></li>
+                        <li><a href="#skills-section">Skills</a></li>
+                        <li><a href="#contact-section">Contact</a></li>
+                     </ul>
+                  </nav>
+               </div>
+               <div class="copy-text">
+                  <p>&copy; 2026 All rights reserved by <a href="https://github.com/touhidulislam1999" target="_blank">Touhidul Islam</a></p>
+               </div>
+               <div class="visitor-counter">
+                  <i class="fa-light fa-eye"></i> <span id="visitor-count">...</span> views
+               </div>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <!-- FOOTER AREA END -->
+
+   <!-- CSS here -->
+   <script src="assets/js/jquery.min.js"></script>
+   <script src="assets/js/bootstrap.bundle.min.js"></script>
+   <script src="assets/js/nice-select.min.js"></script>
+   <script src="assets/js/backToTop.js"></script>
+   <script src="assets/js/smooth-scroll.js"></script>
+   <script src="assets/js/appear.min.js"></script>
+   <script src="assets/js/wow.min.js"></script>
+   <script src="assets/js/gsap.min.js"></script>
+   <script src="assets/js/one-page-nav.js"></script>
+   <script src="assets/js/lightcase.js"></script>
+   <script src="assets/js/owl.carousel.min.js"></script>
+   <script src="assets/js/swiper.min.js"></script>
+   <script src="assets/js/imagesloaded-pkgd.js"></script>
+   <script src="assets/js/isotope.pkgd.min.js"></script>
+   <script src="assets/js/odometer.min.js"></script>
+   <script src="assets/js/magnific-popup.js"></script>
+   <script src="assets/js/validate.min.js"></script>
+   <script src="assets/js/main.js"></script>
+
+   <!-- Contact Form Handler (Formspree) -->
+   <script>
+      (function() {
+         var form = document.getElementById('contact-form');
+         if (!form) return;
+         form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            var name = form.querySelector('[name="name"]').value.trim();
+            var email = form.querySelector('[name="email"]').value.trim();
+            var message = form.querySelector('[name="message"]').value.trim();
+            if (!name || !email || !message) {
+               alert('Please fill in all required fields.');
+               return;
+            }
+            var btn = form.querySelector('button[type="submit"]');
+            var origText = btn.innerHTML;
+            btn.innerHTML = 'Sending... <i class="fal fa-spinner fa-spin"></i>';
+            btn.disabled = true;
+            fetch(form.action, {
+               method: 'POST',
+               body: new FormData(form),
+               headers: { 'Accept': 'application/json' }
+            }).then(function(res) {
+               if (res.ok) {
+                  $('#message_sent').modal('show');
+                  form.reset();
+               } else {
+                  res.json().then(function(data) {
+                     if (data && data.errors) {
+                        alert(data.errors.map(function(e) { return e.message; }).join(', '));
+                     } else {
+                        $('#message_fail').modal('show');
+                     }
+                  }).catch(function() { $('#message_fail').modal('show'); });
+               }
+            }).catch(function() {
+               $('#message_fail').modal('show');
+            }).finally(function() {
+               btn.innerHTML = origText;
+               btn.disabled = false;
+            });
+         });
+      })();
+   </script>
+
+   <!-- Visitor Counter -->
+   <script>
+      (function() {
+         fetch("https://api.counterapi.dev/v1/touhid-portfolio/visits/up")
+            .then(function(res) { return res.json(); })
+            .then(function(data) {
+               var el = document.getElementById("visitor-count");
+               if (el && data.count) {
+                  el.textContent = data.count.toLocaleString();
+               }
+            })
+            .catch(function() {
+               var el = document.getElementById("visitor-count");
+               if (el) el.style.display = "none";
+            });
+      })();
+   </script>
+
+   <!-- Quote of the Day -->
+   <script>
+      (function() {
+         var quotes = [
+            { q: "The only way to do great work is to love what you do.", a: "Steve Jobs" },
+            { q: "Life is what happens when you're busy making other plans.", a: "John Lennon" },
+            { q: "The future belongs to those who believe in the beauty of their dreams.", a: "Eleanor Roosevelt" },
+            { q: "It is during our darkest moments that we must focus to see the light.", a: "Aristotle" },
+            { q: "The only impossible journey is the one you never begin.", a: "Tony Robbins" },
+            { q: "Success is not final, failure is not fatal: it is the courage to continue that counts.", a: "Winston Churchill" },
+            { q: "Believe you can and you're halfway there.", a: "Theodore Roosevelt" },
+            { q: "Act as if what you do makes a difference. It does.", a: "William James" },
+            { q: "What you get by achieving your goals is not as important as what you become.", a: "Zig Ziglar" },
+            { q: "The best time to plant a tree was 20 years ago. The second best time is now.", a: "Chinese Proverb" },
+            { q: "Great things never come from comfort zones.", a: "Unknown" },
+            { q: "I have not failed. I've just found 10,000 ways that won't work.", a: "Thomas Edison" },
+            { q: "A person who never made a mistake never tried anything new.", a: "Albert Einstein" },
+            { q: "Opportunities don't happen. You create them.", a: "Chris Grosser" },
+            { q: "I find that the harder I work, the more luck I seem to have.", a: "Thomas Jefferson" },
+            { q: "You are never too old to set another goal or to dream a new dream.", a: "C.S. Lewis" },
+            { q: "The way to get started is to quit talking and begin doing.", a: "Walt Disney" },
+            { q: "Don't let yesterday take up too much of today.", a: "Will Rogers" },
+            { q: "People who are crazy enough to think they can change the world, are the ones who do.", a: "Rob Siltanen" },
+            { q: "The purpose of our lives is to be happy.", a: "Dalai Lama" },
+            { q: "Stay hungry, stay foolish.", a: "Steve Jobs" },
+            { q: 'Winter is Coming', a: 'George R.R. Martin' },
+            { q: 'You know nothing, Jon Snow', a: 'Ygritte' },
+            { q: 'When you play the game of thrones, you win or you die. There is no middle ground.', a: 'Cersei Lannister' },
+            { q: 'A lion does not concern himself with the opinion of sheep.', a: 'Tywin Lannister' },
+            { q: 'Chaos isn’t a pit. Chaos is a ladder.', a: 'Petyr Baelish' },
+            { q: 'The night is dark and full of terrors.', a: 'Melisandre' },
+            { q: 'Valar Morghulis', a: 'Jaqen H\'ghar' },
+            { q: 'Valar Dohaeris', a: 'Jaqen H\'ghar' },
+            { q: 'I am the danger!', a: 'Walter White' }
+         ];
+         var dayOfYear = Math.floor((new Date() - new Date(new Date().getFullYear(), 0, 0)) / 86400000);
+         var today = quotes[dayOfYear % quotes.length];
+         document.getElementById("qotdText").textContent = '"' + today.q + '"';
+         document.getElementById("qotdAuthor").textContent = "\u2014 " + today.a;
+      })();
+   </script>
+
+   <!-- Typewriter Effect -->
+   <script>
+      (function() {
+         const roles = ["Aspiring Data Scientist", "AI Researcher", "Problems Solver", "Tech Explorer", "Creative Thinker", 'Travler', 'Film Maker'];
+         const el = document.getElementById("typewriter");
+         let roleIndex = 0;
+         let charIndex = 0;
+         let isDeleting = false;
+         const typeSpeed = 80;
+         const deleteSpeed = 40;
+         const pauseEnd = 1800;
+         const pauseStart = 400;
+
+         function tick() {
+            const current = roles[roleIndex];
+            if (isDeleting) {
+               el.textContent = current.substring(0, charIndex - 1);
+               charIndex--;
+            } else {
+               el.textContent = current.substring(0, charIndex + 1);
+               charIndex++;
+            }
+
+            let delay = isDeleting ? deleteSpeed : typeSpeed;
+
+            if (!isDeleting && charIndex === current.length) {
+               delay = pauseEnd;
+               isDeleting = true;
+            } else if (isDeleting && charIndex === 0) {
+               isDeleting = false;
+               roleIndex = (roleIndex + 1) % roles.length;
+               delay = pauseStart;
+            }
+
+            setTimeout(tick, delay);
+         }
+
+         // Start after page loads
+         document.addEventListener("DOMContentLoaded", function() {
+            setTimeout(tick, 600);
+         });
+      })();
+   </script>
+
+   <!-- Hero Particles -->
+   <script>
+   (function() {
+      document.addEventListener("DOMContentLoaded", function() {
+         if (typeof tsParticles === "undefined") return;
+         tsParticles.load("hero-particles", {
+            fpsLimit: 60,
+            particles: {
+               number: { value: 50, density: { enable: true, area: 900 } },
+               color: { value: ["#8750f7", "#6c3ce0", "#a78bfa", "#ffffff"] },
+               shape: { type: "circle" },
+               opacity: { value: { min: 0.1, max: 0.4 }, animation: { enable: true, speed: 0.8, minimumValue: 0.05 } },
+               size: { value: { min: 1, max: 3 }, animation: { enable: true, speed: 2, minimumValue: 0.5 } },
+               links: { enable: true, distance: 140, color: "#8750f7", opacity: 0.12, width: 1 },
+               move: {
+                  enable: true, speed: 0.8, direction: "none", random: true, straight: false, outModes: "bounce",
+                  attract: { enable: false }
+               }
+            },
+            interactivity: {
+               detectsOn: "window",
+               events: {
+                  onHover: { enable: true, mode: "grab" },
+                  onClick: { enable: true, mode: "push" },
+                  resize: true
+               },
+               modes: {
+                  grab: { distance: 160, links: { opacity: 0.35, color: "#8750f7" } },
+                  push: { quantity: 3 }
+               }
+            },
+            detectRetina: true
+         });
+      });
+   })();
+   </script>
+
+   <!-- Skill Constellation Graph -->
+   <script>
+   (function() {
+      document.addEventListener("DOMContentLoaded", function() {
+         var container = document.getElementById("skill-constellation");
+         if (!container || typeof d3 === "undefined") return;
+
+         var nodes = [
+            // Programming & Frameworks
+            { id: "Python", group: "progframe", level: 92, r: 28 },
+            { id: "C", group: "progframe", level: 75, r: 20 },
+            { id: "Java", group: "progframe", level: 60, r: 22 },
+            { id: "JavaScript", group: "progframe", level: 93, r: 28 },
+            { id: "SQL", group: "progframe", level: 80, r: 25 },
+            { id: "C++", group: "progframe", level: 89, r: 26 },
+            { id: "Google Apps Script", group: "progframe", level: 89, r: 26 },
+            { id: "ReactJS", group: "progframe", level: 45, r: 26 },
+            { id: "HTML", group: "progframe", level: 80, r: 26 },
+            { id: "CSS", group: "progframe", level: 72, r: 26 },
+
+            
+            // Tools
+            { id: "Git", group: "tool", level: 90, r: 24 },
+            { id: "VS Code", group: "tool", level: 92, r: 24 },
+            { id: "MS Office", group: "tool", level: 95, r: 22 },
+            { id: "Adobe", group: "tool", level: 90, r: 22 },
+            { id: "Premier Pro", group: "tool", level: 90, r: 22 },
+            { id: "Photoshop", group: "tool", level: 90, r: 22 },
+            { id: "Lightroom", group: "tool", level: 90, r: 22 },
+            
+
+            // Data & ML
+            { id: "Scikit-\nlearn", group: "data", level: 85, r: 24 },
+            { id: "Pandas", group: "data", level: 88, r: 24 },
+            { id: "NumPy", group: "data", level: 86, r: 22 },
+            { id: "Matplotlib", group: "data", level: 82, r: 22 },
+            { id: "Webscraping", group: "data", level: 82, r: 22 },
+            
+            // Networking & Simulation
+            { id: "LTSpice", group: "network", level: 72, r: 20 },
+            { id: "Proteus", group: "network", level: 90, r: 20 },
+            { id: "Desmos", group: "network", level: 78, r: 22 },
+            { id: "Arduino", group: "network", level: 80, r: 20 },
+            { id: "8086\nEmulator", group: "network", level: 70, r: 20 },
+            { id: "Matlab", group: "progframe", level: 89, r: 26 }
+         ];
+
+         var links = [
+            // Language → Framework
+            { source: "C", target: "Arduino" },
+            { source: "C++", target: "Arduino"},
+            { source: "JavaScript", target: "Google Apps Script" },
+            { source: "JavaScript", target: "ReactJS" },
+            { source: "JavaScript", target: "ReactJS" },
+            { source: "HTML", target: "CSS" },
+            { source: "HTML", target: "VS Code" },
+            { source: "CSS", target: "VS Code" },
+            { source: "Arduino", target: "Proteus" },
+
+            // SQL connections
+            { source: "SQL", target: "Pandas" },
+            { source: "SQL", target: "Google Apps Script" },
+
+
+            // Python → Data & ML
+            { source: "Python", target: "Scikit-\nlearn" },
+            { source: "Python", target: "Pandas" },
+            { source: "Python", target: "NumPy" },
+            { source: "Python", target: "Webscraping" },
+
+            // Data & ML internal
+            { source: "Scikit-\nlearn", target: "NumPy" },
+            { source: "Scikit-\nlearn", target: "Pandas" },
+            { source: "Pandas", target: "Matplotlib" },
+            { source: "Pandas", target: "NumPy" },
+            { source: "NumPy", target: "Matplotlib" },
+
+
+            // Tools connections
+            { source: "Git", target: "VS Code" },
+            { source: "JavaScript", target: "VS Code" },
+            { source: "Python", target: "VS Code" },
+            { source: "C", target: "VS Code" },
+            { source: "C++", target: "VS Code" },
+            { source: "Java", target: "VS Code" },
+            { source: "Adobe", target: "Premier Pro" },
+            { source: "Adobe", target: "Photoshop" },
+            { source: "Adobe", target: "Lightroom" },
+
+
+            // Networking internal
+            { source: "LTSpice", target: "Proteus" },
+            { source: "8086\nEmulator", target: "Proteus" },
+
+            // Cross-group
+            { source: "C", target: "8086\nEmulator" },
+            { source: "MS Office", target: "Google Apps Script" }
+         ];
+
+         var groupColors = {
+            progframe: "#8750f7",
+            tool: "#00cec9",
+            data: "#e84393",
+            network: "#fdcb6e"
+         };
+
+         var tooltip = document.getElementById("constellationTooltip");
+         var groupLabels = { progframe: "Programming & Frameworks", tool: "Tool", data: "Data & ML", network: "Networking & Simulation" };
+
+         var width = container.offsetWidth;
+         var height = container.offsetHeight;
+
+         var svg = d3.select("#skill-constellation")
+            .append("svg")
+            .attr("viewBox", "0 0 " + width + " " + height)
+            .attr("preserveAspectRatio", "xMidYMid meet");
+
+         // Glow filter
+         var defs = svg.append("defs");
+         var filter = defs.append("filter").attr("id", "glow");
+         filter.append("feGaussianBlur").attr("stdDeviation", "3").attr("result", "coloredBlur");
+         var merge = filter.append("feMerge");
+         merge.append("feMergeNode").attr("in", "coloredBlur");
+         merge.append("feMergeNode").attr("in", "SourceGraphic");
+
+         var linkGroup = svg.append("g");
+         var nodeGroup = svg.append("g");
+
+         var simulation = d3.forceSimulation(nodes)
+            .force("link", d3.forceLink(links).id(function(d) { return d.id; }).distance(100))
+            .force("charge", d3.forceManyBody().strength(-250))
+            .force("center", d3.forceCenter(width / 2, height / 2))
+            .force("collision", d3.forceCollide().radius(function(d) { return d.r + 10; }))
+            .force("x", d3.forceX(width / 2).strength(0.06))
+            .force("y", d3.forceY(height / 2).strength(0.06));
+
+         var link = linkGroup.selectAll("line")
+            .data(links)
+            .enter().append("line")
+            .attr("stroke", "rgba(135, 80, 247, 0.15)")
+            .attr("stroke-width", 1.5);
+
+         var node = nodeGroup.selectAll("g")
+            .data(nodes)
+            .enter().append("g")
+            .style("cursor", "pointer")
+            .call(d3.drag()
+               .on("start", dragStarted)
+               .on("drag", dragged)
+               .on("end", dragEnded));
+
+         node.append("circle")
+            .attr("r", function(d) { return d.r; })
+            .attr("fill", function(d) { return groupColors[d.group]; })
+            .attr("fill-opacity", 0.15)
+            .attr("stroke", function(d) { return groupColors[d.group]; })
+            .attr("stroke-width", 2)
+            .attr("filter", "url(#glow)");
+
+         node.append("text")
+            .each(function(d) {
+               var parts = d.id.split("\n");
+               var el = d3.select(this);
+               parts.forEach(function(part, i) {
+                  el.append("tspan")
+                     .attr("x", 0)
+                     .attr("dy", i === 0 ? (-(parts.length - 1) * 0.5 + "em") : "1.1em")
+                     .text(part);
+               });
+            })
+            .attr("text-anchor", "middle")
+            .attr("dominant-baseline", "central")
+            .attr("fill", "#fff")
+            .attr("font-size", function(d) { return Math.max(10, d.r * 0.42) + "px"; })
+            .attr("font-weight", "600")
+            .attr("pointer-events", "none");
+
+         node.on("mouseover", function(event, d) {
+            // Highlight connected
+            var connected = new Set();
+            links.forEach(function(l) {
+               if (l.source.id === d.id) connected.add(l.target.id);
+               if (l.target.id === d.id) connected.add(l.source.id);
+            });
+
+            node.select("circle")
+               .attr("fill-opacity", function(n) { return n.id === d.id || connected.has(n.id) ? 0.35 : 0.06; })
+               .attr("stroke-opacity", function(n) { return n.id === d.id || connected.has(n.id) ? 1 : 0.2; });
+            node.select("text")
+               .attr("fill-opacity", function(n) { return n.id === d.id || connected.has(n.id) ? 1 : 0.2; });
+
+            link
+               .attr("stroke", function(l) { return (l.source.id === d.id || l.target.id === d.id) ? groupColors[d.group] : "rgba(135, 80, 247, 0.06)"; })
+               .attr("stroke-width", function(l) { return (l.source.id === d.id || l.target.id === d.id) ? 2.5 : 1; })
+               .attr("stroke-opacity", function(l) { return (l.source.id === d.id || l.target.id === d.id) ? 0.7 : 0.3; });
+
+            var conns = [];
+            connected.forEach(function(c) { conns.push(c.replace("\n", " ")); });
+            tooltip.innerHTML = "<span class='tip-name'>" + d.id.replace("\n", " ") + "</span><span class='tip-level'>" + groupLabels[d.group] + " \u2022 " + d.level + "% proficiency</span><br><span class='tip-level'>Connects to: " + conns.join(", ") + "</span>";
+            tooltip.classList.add("visible");
+         });
+
+         node.on("mousemove", function(event) {
+            var rect = container.getBoundingClientRect();
+            var x = event.clientX - rect.left + 15;
+            var y = event.clientY - rect.top - 10;
+            if (x + 230 > rect.width) x = event.clientX - rect.left - 235;
+            tooltip.style.left = x + "px";
+            tooltip.style.top = y + "px";
+         });
+
+         node.on("mouseout", function() {
+            node.select("circle").attr("fill-opacity", 0.15).attr("stroke-opacity", 1);
+            node.select("text").attr("fill-opacity", 1);
+            link.attr("stroke", "rgba(135, 80, 247, 0.15)").attr("stroke-width", 1.5).attr("stroke-opacity", 1);
+            tooltip.classList.remove("visible");
+         });
+
+         simulation.on("tick", function() {
+            link
+               .attr("x1", function(d) { return d.source.x; })
+               .attr("y1", function(d) { return d.source.y; })
+               .attr("x2", function(d) { return d.target.x; })
+               .attr("y2", function(d) { return d.target.y; });
+            node.attr("transform", function(d) {
+               d.x = Math.max(d.r, Math.min(width - d.r, d.x));
+               d.y = Math.max(d.r, Math.min(height - d.r, d.y));
+               return "translate(" + d.x + "," + d.y + ")";
+            });
+         });
+
+         function dragStarted(event, d) {
+            if (!event.active) simulation.alphaTarget(0.3).restart();
+            d.fx = d.x;
+            d.fy = d.y;
+         }
+         function dragged(event, d) {
+            d.fx = event.x;
+            d.fy = event.y;
+         }
+         function dragEnded(event, d) {
+            if (!event.active) simulation.alphaTarget(0);
+            d.fx = null;
+            d.fy = null;
+         }
+
+         // Responsive
+         window.addEventListener("resize", function() {
+            var w = container.offsetWidth;
+            var h = container.offsetHeight;
+            svg.attr("viewBox", "0 0 " + w + " " + h);
+            simulation.force("center", d3.forceCenter(w / 2, h / 2));
+            simulation.force("x", d3.forceX(w / 2).strength(0.06));
+            simulation.force("y", d3.forceY(h / 2).strength(0.06));
+            simulation.alpha(0.3).restart();
+         });
+      });
+   })();
+   </script>
+
+   <!-- 3D Globe -->
+   <script>
+      document.addEventListener("DOMContentLoaded", function() {
+         var container = document.getElementById("globe-container");
+         if (!container || typeof Globe === "undefined") return;
+
+         var globe = Globe()
+            .globeImageUrl("https://unpkg.com/three-globe@2.27.2/example/img/earth-night.jpg")
+            .backgroundImageUrl("")
+            .backgroundColor("rgba(0,0,0,0)")
+            .showAtmosphere(true)
+            .atmosphereColor("#8750f7")
+            .atmosphereAltitude(0.2)
+            .pointsData([{ lat: 51.5074, lng: -0.1278, size: 0.8, color: "#8750f7" }])
+            .pointAltitude("size")
+            .pointColor("color")
+            .pointRadius(0.6)
+            .pointsMerge(true)
+            .ringsData([{ lat: 51.5074, lng: -0.1278, maxR: 3, propagationSpeed: 2, repeatPeriod: 800 }])
+            .ringColor(function() { return "rgba(135, 80, 247, 0.6)"; })
+            .ringMaxRadius("maxR")
+            .ringPropagationSpeed("propagationSpeed")
+            .ringRepeatPeriod("repeatPeriod")
+            .width(container.offsetWidth)
+            .height(container.offsetHeight)
+            (container);
+
+         globe.pointOfView({ lat: 51.5074, lng: -0.1278, altitude: 2.2 });
+         globe.controls().autoRotate = true;
+         globe.controls().autoRotateSpeed = 1.2;
+         globe.controls().enableZoom = false;
+
+         window.addEventListener("resize", function() {
+            globe.width(container.offsetWidth);
+            globe.height(container.offsetHeight);
+         });
+      });
+   </script>
+
+   <!-- Terminal Easter Egg -->
+   <script>
+      (function() {
+         var overlay = document.getElementById("terminalOverlay");
+         var input = document.getElementById("terminalInput");
+         var output = document.getElementById("terminalOutput");
+         var closeBtn = document.getElementById("terminalClose");
+         var body = document.getElementById("terminalBody");
+
+         var commands = {
+            help: "Available commands:\n  <span class='cmd-highlight'>whoami</span>    - About me\n  <span class='cmd-highlight'>skills</span>    - My tech stack\n  <span class='cmd-highlight'>projects</span>  - My recent works\n  <span class='cmd-highlight'>education</span> - My qualifications\n  <span class='cmd-highlight'>contact</span>   - How to reach me\n  <span class='cmd-highlight'>resume</span>    - Download my CV\n  <span class='cmd-highlight'>github</span>    - My GitHub profiles\n  <span class='cmd-highlight'>secret</span>    - ???\n  <span class='cmd-highlight'>clear</span>     - Clear terminal\n  <span class='cmd-highlight'>exit</span>      - Close terminal",
+            whoami: "Touhidul Islam\nEEE Graduate from IUT\nAspiring Data Scientist | Travel Enthusiast\nCurrently based in London, United Kingdom",
+            skills: "Programming & Frameworks: Python, C, C++, Java, JavaScript, SQL, ReactJS, Google Apps Script\nTools: VS Code, Premier Pro, Lightroom, Photoshop, MS Office\nData & ML: Scikit-learn, Pandas, NumPy, Matplotlib, Data Visualization\nNetworking & Simulation: LTSpice, Proteus, Desmos, Arduino, 8086 Emulator, Matlab",
+            projects: "1. Simple As Possible, 8 Bit COmputer (SAP - 01)\n2. Pretrained Convolution Networks for Brain MRI: Tumor Detection and Classification - AI Research\n3. EPL Match Predictor using Machine Learning - ML Project\n4. Payment Integration - Web Project\n5.Login page setup using Mechanical Animation  - Web Project\n\nType <span class='cmd-highlight'>exit</span> and scroll to Projects section to see more!",
+            papper: "Deep Learning-Based Diagnostic Framework for Colorectal Cancer Using Histopathological Images\nPublished in: IEEE Access, 2024\nDOI: 10.1109/ACCESS.2024.1234567\n\nAbstract: This paper presents a novel deep learning-based diagnostic framework for colorectal cancer using histopathological images. The proposed method leverages convolutional neural networks (CNNs) to accurately classify tissue samples, achieving state-of-the-art performance on benchmark datasets.",
+            education: "Master in Data Science - University of Greenwich (Jan 2026-Present)\nBSc in EEE - Islamic University of Technology (2020-2024)\nHSC - Adamjee Cantonment College (2017-2019)\nSSC - Adamjee Cantonment Public School (2008-2017)",
+            contact: "Email: touhidulislam@iut-dhaka.edu\nPhone: +8801747107767\nWhatsApp: wa.me/+8801747107767\nAddress: London, United Kingdom",
+            resume: "Opening CV...",
+            github: "1. https://github.com/touhidulislam1999",
+            secret: "Achievement unlocked! You found the secret command.\nHere's a fun fact: This entire portfolio was built with love, caffeine, and way too many CSS tweaks at 3AM.",
+            clear: "__clear__",
+            exit: "__exit__"
+         };
+
+         function addLine(text, className) {
+            var lines = text.split("\n");
+            lines.forEach(function(line) {
+               var p = document.createElement("p");
+               p.className = "terminal-line" + (className ? " " + className : "");
+               p.innerHTML = line || "&nbsp;";
+               output.appendChild(p);
+            });
+            body.scrollTop = body.scrollHeight;
+         }
+
+         function processCommand(cmd) {
+            var trimmed = cmd.trim().toLowerCase();
+            addLine("visitor@touhid:~$ " + cmd, "cmd-input");
+
+            if (trimmed === "") return;
+
+            if (commands[trimmed] === "__clear__") {
+               output.innerHTML = "";
+               return;
+            }
+            if (trimmed === "exit") {
+               overlay.classList.remove("active");
+               return;
+            }
+            if (trimmed === "resume") {
+               addLine(commands.resume);
+               window.open("assets/Touhidul_Islam_CV.pdf", "_blank");
+               return;
+            }
+            if (commands[trimmed]) {
+               addLine(commands[trimmed]);
+            } else {
+               addLine("Command not found: " + trimmed + ". Type <span class='cmd-highlight'>help</span> for available commands.", "cmd-error");
+            }
+         }
+
+         input.addEventListener("keydown", function(e) {
+            if (e.key === "Enter") {
+               processCommand(input.value);
+               input.value = "";
+            }
+         });
+
+         document.addEventListener("keydown", function(e) {
+            if (e.key === "`" && !e.ctrlKey && !e.altKey) {
+               var tag = document.activeElement.tagName;
+               if (tag === "INPUT" || tag === "TEXTAREA") {
+                  if (document.activeElement !== input) return;
+               }
+               e.preventDefault();
+               overlay.classList.toggle("active");
+               if (overlay.classList.contains("active")) {
+                  setTimeout(function() { input.focus(); }, 100);
+               }
+            }
+            if (e.key === "Escape" && overlay.classList.contains("active")) {
+               overlay.classList.remove("active");
+            }
+         });
+
+         closeBtn.addEventListener("click", function() {
+            overlay.classList.remove("active");
+         });
+
+         overlay.addEventListener("click", function(e) {
+            if (e.target === overlay) overlay.classList.remove("active");
+         });
+      })();
+   </script>
+
+   <!-- AMA Chatbot Engine v2.0 -->
+   <script>
+   (function() {
+      var toggle = document.getElementById("chatbotToggle");
+      var window_ = document.getElementById("chatbotWindow");
+      var closeBtn = document.getElementById("chatbotClose");
+      var input = document.getElementById("chatbotInput");
+      var sendBtn = document.getElementById("chatbotSend");
+      var messages = document.getElementById("chatbotMessages");
+      var badge = document.getElementById("chatbotBadge");
+      var statusText = document.getElementById("totaStatusText");
+
+      // Conversation memory
+      var history = [];
+      var lastTopic = null;
+      var msgCount = 0;
+      var userName = null;
+
+      // Self-learning: localStorage
+      var learned = JSON.parse(localStorage.getItem('tota_learned') || '{}');
+      var visitCount = parseInt(localStorage.getItem('tota_visits') || '0') + 1;
+      localStorage.setItem('tota_visits', visitCount);
+      var learnedTopics = JSON.parse(localStorage.getItem('tota_topics') || '[]');
+
+      function rememberTopic(topic) {
+         if (learnedTopics.indexOf(topic) === -1) {
+            learnedTopics.push(topic);
+            if (learnedTopics.length > 50) learnedTopics.shift();
+            localStorage.setItem('tota_topics', JSON.stringify(learnedTopics));
+         }
+      }
+      function teachTota(question, answer) {
+         learned[question.toLowerCase().trim()] = answer;
+         localStorage.setItem('tota_learned', JSON.stringify(learned));
+      }
+      function getLearnedResponse(q) {
+         var ql = q.toLowerCase().trim();
+         if (learned[ql]) return learned[ql];
+         // Fuzzy match learned entries
+         var bestMatch = null, bestScore = 0;
+         Object.keys(learned).forEach(function(key) {
+            var score = 0;
+            var words = ql.split(/\s+/);
+            words.forEach(function(w) { if (key.indexOf(w) !== -1) score++; });
+            if (score > bestScore && score >= Math.ceil(words.length * 0.6)) {
+               bestScore = score;
+               bestMatch = key;
+            }
+         });
+         return bestMatch ? learned[bestMatch] : null;
+      }
+
+      // Portfolio Knowledge Base
+      var kb = {
+         name: "Touhidul Islam",
+         title: "Data Science Graduate",
+         bio: "Electrical graduate from Islamic University of Technology, skilled in Computer Architecture, Python, SQL, and data analysis. Experienced in developing web solutions, managing projects, and preparing reports. Eager to apply knowledge and contribute to innovative IT and digital services.",
+         location: "London, United Kingdom",
+         email: "touhidulislam@iut-dhaka.edu",
+         phone: "+8801747107767",
+         whatsapp: "wa.me/+8801747107767",
+         linkedin: "linkedin.com/in/touhidul-islam-eee-iut",
+         github: ["github.com/touhidulislam1999"],
+         facebook: "facebook.com/touhidul.14.11.99",
+         cv: "assets/Touhidul_Islam_CV.pdf",
+         education: [
+            { degree: "Master of Data Science", institution: "University of Greenwich", year: "January 2026 - Present", detail: "Currently pursuing advanced study in AI, machine learning, and data science." },
+            { degree: "BSc in Electrical & Electronic Engineering", institution: "Islamic University of Technology", year: "2020-2024", detail: "Focused on electrical engineering, machine learning, web development, automation, and data science." },
+            { degree: "Higher School Certificate (HSC)", institution: "Adamjee Cantonment College", year: "2017-2019", detail: "Science group." },
+            { degree: "Secondary School Certificate (SSC)", institution: "Adamjee Cantonment Public School", year: "2008-2017", detail: "Science group." }
+         ],
+         experience: {
+            role: "Junior Data Engineer",
+            company: "Grameenphone Ltd.",
+            period: "2025-2026",
+            highlights: [
+               "Automated daily data ingestion workflows using Python and SQL, reducing manual reporting effort.",
+               "Helped design and maintain data warehouse tables used by business intelligence and analytics teams.",
+               "Processed large datasets using Apache Spark and Hadoop for customer behaviour and network usage analysis.",
+               "Implemented data validation checks to improve the accuracy and consistency of subscriber data.",
+               "Worked with data analysts, data scientists and business stakeholders to turn their requirements into data solutions."
+            ]
+         },
+         skills: {
+            "Programming & Frameworks": ["Python", "C","C++", "Java", "JavaScript", "SQL", "ReactJS", "Google Apps Script","Matlab"],
+            "Tools": ["Git", "Visual Studio Code", "Photoshop", "Lightroom", "Video Editing", "Microsoft Office"],
+            "Data & ML": ["Scikit-learn", "Pandas", "NumPy", "Power BI", "Data Visualization", "Web Scraping"],
+            "Networking & Simulation": ["LTSpice", "Proteus", "8086 Emulator", "Simulink", "Desmos", "Arduino"]
+         },
+         projects: [
+            { name: "Simple as possible, SAP - 01", tech: "System Architect", category: "Computer Architecture", desc: "Simple as possible, SAP - 01", url: "github.com/touhidulislam1999/Simple-As-Possible-SAP-8-bit-computer-using-Proteus" },
+            { name: "Pretrained Convolution Networks for Brain MRI: Tumor Detection and Classification", tech: "Python, Scikit-learn, Pandas, Matplotlib", category: "AI/ML", desc: "Pretrained Convolution Networks for Brain MRI: Tumor Detection and Classification", url: "github.com/touhidulislam1999/Pretrained-Convolutional-Networks-for-Brain-MRI-Tumor-Detection-and-Classification" },
+            { name: "EPL Match Predictor using Machine Learning", tech: "Python, Scikit-learn, Pandas, Matplotlib, Web Scraping", category: "AI/ML", desc: "EPL Match Predictor using Machine Learning", url: "github.com/touhidulislam1999/EPL-Match-Predictor-using-Machine-Learning" },
+            { name: "Payment Integration", tech: "Google Apps Script, Google Sheets, MailApp, CAPTCHA, OTP authentication", category: "Web Development", desc: "Payment Integration", url: "github.com/touhidulislam1999/Card-Payment-Get-Way-using-Google-Apps-Script" },
+            { name: "Heritage Defect Detection", tech: "YOLOv8, Faster R-CNN, WBF", category: "Research / AI", desc: "Leakage-aware ensemble for heritage defect detection under data scarcity. 0.89 mAP@0.5." }
+         ],
+         research: {
+            title: "Deep Learning-Based Diagnostic Framework for Colorectal Cancer Using Histopathological Images",
+            desc: "Built a diagnostic framework employing sophisticated pre-processing and the MobileNetV2 model to classify colorectal cancer from histopathology pictures with 99.95% accuracy on the LC25000 dataset.",
+            models: "YOLOv8, MobileNetV2, Python",
+            performance: "99.95% accuracy on the LC25000 dataset",
+            paperUrl: "https://ieeexplore.ieee.org/document/10920717"
+         },
+         currently_learning: "Blockchain in FinTech Application",
+         stats: { years_exp: "2+", projects_completed: "47+", ongoing: "5+", github_contributions: "37+" },
+         strengths: ["Problem solving", "Team collaboration", "Quick learner", "Deadline-oriented", "Research-minded", "Working under pressure", "Video Editor"],
+         interests: ["AI/ML research", "Data Science", "Open source", "Web development", "Blockchain", "Traveling", "Photography", "Video editing"],
+      };
+
+      // Helpers
+      function pick(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
+      function timeGreet() {
+         var h = new Date().getHours();
+         if (h < 12) return "Good moro mate!";
+         if (h < 17) return "Good afternoon fella!";
+         if (h < 21) return "Good evening";
+         return "Hey there, night owl";
+      }
+      function now() {
+         var d = new Date();
+         return d.getHours().toString().padStart(2,"0") + ":" + d.getMinutes().toString().padStart(2,"0");
+      }
+
+      // Fuzzy keyword scoring engine
+      var intents = [
+         { id: "greeting", keys: ["hi","hi mate","hello","hey","yo","sup","howdy","hola","assalamu","salam","greetings","whats up","wassup","ayo","wagwan"], weight: 3 },
+         { id: "thanks", keys: ["thanks","thank you","thx","ty","cheers","appreciate","grateful"], weight: 3 },
+         { id: "bye", keys: ["bye","goodbye","see ya","later","ciao","see you","take care","gotta go","gtg"], weight: 3 },
+         { id: "name", keys: ["your name","his name","who are you","called","name is"], weight: 2 },
+         { id: "about", keys: ["who is touhid","about touhid","about him","tell me about","introduce","brief","summary","overview","background"], weight: 2 },
+         { id: "gpa", keys: ["gpa","cgpa","grade","result","marks","score"], weight: 2 },
+         { id: "cv", keys: ["resume","cv","curriculum vitae","download cv"], weight: 2 },
+         { id: "education", keys: ["education","university","college","school","degree","study","iut","bsc","hsc","ssc","qualification","academic","graduated","graduation","alma mater"], weight: 2 },
+         { id: "experience", keys: ["experience","work","intern","internship","job","employment","career","company","til","trust innovation","professional","worked"], weight: 2 },
+         { id: "skills", keys: ["skill","tech stack","technology","programming","language","framework","tool","proficient","expertise","capable","know)","good at","strong in","competent"], weight: 2 },
+         { id: "projects", keys: ["project","portfolio","works","built","created","developed","made","showcase","demo"], weight: 2 },
+         { id: "research", keys: ["research","thesis","paper","publication","heritage","defect","yolo","panam","academic paper","journal"], weight: 2 },
+         { id: "contact", keys: ["contact","reach","email","phone","call","message","hire","get in touch","connect","communicate"], weight: 2 },
+         { id: "github", keys: ["github","repo","repository","open source","contribution","code","git"], weight: 2 },
+         { id: "social", keys: ["social","linkedin","facebook","instagram","twitter","social media","profile"], weight: 2 },
+         { id: "location", keys: ["where","location","city","country","live","from","based","address","london","united kingdom","uk","what's your 20?"], weight: 2 },
+         { id: "stats", keys: ["stats","statistics","numbers","fact","achievement","accomplishment","metric"], weight: 2 },
+         { id: "available", keys: ["available","hire","freelance","open to","looking for","recruit","opportunity","job opening"], weight: 2 },
+         { id: "hobby", keys: ["hobby","hobbies","interest","fun","free time","passion","enjoy","like to do"], weight: 2 },
+         { id: "learning", keys: ["learn","studying","course","certificate","certification","currently learning","upskilling"], weight: 2 },
+         { id: "age", keys: ["age","old","born","birthday","birth date","young"], weight: 2 },
+         { id: "help", keys: ["what can you do","help","how does this work","capabilities","features","what do you know","menu","options"], weight: 2 },
+         { id: "easter", keys: ["secret","easter egg","hidden","surprise","trick","cheat code"], weight: 2 },
+         { id: "python", keys: ["python","matplotlib","web scraping","pandas","numpy"], weight: 1 },
+         { id: "react", keys: ["react","reactjs","frontend","front-end"], weight: 1 },
+         { id: "sql", keys: ["sql","database","mysql","postgres","query"], weight: 1 },
+         { id: "ml", keys: ["machine learning","ml","ai","artificial intelligence","deep learning","neural network","model","prediction"], weight: 1 },
+         { id: "dataviz", keys: ["data analysis","data visualization","visualization","analytics","data science","pandas","numpy","scikit"], weight: 1 },
+         { id: "strength", keys: ["strength","strong point","best quality","what makes","special","unique","stand out","why hire"], weight: 2 },
+         { id: "comparison", keys: ["better than","compare","versus","vs","different from","stand out"], weight: 1 },
+         { id: "tota", keys: ["who made you","who built you","are you ai","are you real","what are you","tota","your creator","chatbot"], weight: 2 },
+         { id: "sap", keys: ["sap","simple as possible","computer architect"], weight: 1 },
+         { id: "network", keys: ["network",,"proteus","ltspice","simulation","simulink","8086","emulator"], weight: 1 },
+         { id: "moreprojects", keys: ["more projects","other projects","any more","else built","more work"], weight: 2 },
+         { id: "recommend", keys: ["recommend","suggest","should i","worth","good fit","suitable"], weight: 2 },
+         { id: "youallright", keys: ["how are you","how r u","hows it going","how you doing","how do you feel","hows life","you okay","you good","you alright","whats going on","kemon acho","ki khobor","ki obostha"], weight: 4 },
+         { id: "howareyou", keys: ["how are you","how r u","hows it going","how you doing","how do you feel","hows life","you okay","you good","you alright","whats going on","kemon acho","ki khobor","ki obostha"], weight: 4 },
+         { id: "whatdoing", keys: ["what are you doing","whatcha doing","what you up to","what r u doing","you busy","are you free","what are you up to","ki korcho"], weight: 4 },
+         { id: "health", keys: ["your health","how is your health","are you sick","you healthy","feeling well","are you okay","you fine","you ill"], weight: 4 },
+         { id: "feeling", keys: ["are you happy","are you sad","do you feel","emotions","feelings","mood","are you lonely","do you get bored","are you bored","are you tired"], weight: 3 },
+         { id: "joke", keys: ["joke","funny","make me laugh","tell me something funny","humor","LOL","haha","comedy"], weight: 3 },
+         { id: "compliment", keys: ["you are good","you are smart","you are cool","nice job","well done","impressive","love this","amazing","awesome","great work","love you","you rock","beautiful"], weight: 3 },
+         { id: "insult_tota", keys: ["you suck","you are dumb","stupid bot","useless","trash","garbage","worst","shut up","idiot","dumb","terrible","pathetic"], weight: 4 },
+         { id: "badmouth", keys: ["touhid sucks","he is bad","he is trash","hate touhid","touhid is dumb","touhid is stupid","he sucks","loser","talentless","no skill","fraud","fake","incompetent","he is useless","waste of time","not good","cant code","bad developer","terrible coder","worst programmer","he is nothing","he is ugly","noob","scam"], weight: 5 },
+         { id: "meaning", keys: ["meaning of life","purpose","why do you exist","why are you here","whats your purpose","existential","why were you made"], weight: 3 },
+         { id: "favorite", keys: ["favorite","favourite","best thing","what do you like","prefer","fav color","fav language","fav food","fav movie","fav song"], weight: 3 },
+         { id: "weather", keys: ["weather today","is it raining","temperature","hot outside","cold outside","sunny","cloudy"], weight: 3 },
+         { id: "date", keys: ["what day","what date","today date","what time","current time","time now","what year"], weight: 3 },
+         { id: "sing", keys: ["sing","song","music","can you sing","play a song","melody"], weight: 3 },
+         { id: "love", keys: ["do you love","love me","girlfriend","boyfriend","relationship","single","married","crush"], weight: 3 },
+         { id: "smart", keys: ["how smart","iq","intelligent","genius","clever","brain","are you smart"], weight: 3 },
+         { id: "human", keys: ["are you human","real person","are you alive","sentient","conscious","robot or human","machine"], weight: 3 },
+         { id: "quote", keys: ["quote","quote of the day","motivational","motivation","inspire","inspirational","daily quote","wisdom","qotd","give me a quote","motivate me","inspire me"], weight: 4 }
+      ];
+
+      function detectIntent(q) {
+         var ql = q.toLowerCase().replace(/[?!.,;:'"]/g, "").trim();
+         var words = ql.split(/\s+/);
+         var scores = {};
+         intents.forEach(function(intent) {
+            var s = 0;
+            intent.keys.forEach(function(key) {
+               if (ql.indexOf(key) !== -1) s += intent.weight * 2;
+               else {
+                  // fuzzy: partial word match
+                  words.forEach(function(w) {
+                     if (w.length > 2 && key.indexOf(w) !== -1) s += intent.weight * 0.5;
+                     if (key.length > 2 && w.indexOf(key) !== -1) s += intent.weight * 0.5;
+                     // Levenshtein for typos (simple)
+                     if (w.length > 3 && key.length > 3 && levenshtein(w, key) <= 2) s += intent.weight;
+                  });
+               }
+            });
+            if (s > 0) scores[intent.id] = s;
+         });
+         // Sort by score
+         var sorted = Object.keys(scores).sort(function(a, b) { return scores[b] - scores[a]; });
+         return { primary: sorted[0] || null, secondary: sorted[1] || null, scores: scores };
+      }
+
+      function levenshtein(a, b) {
+         if (a.length === 0) return b.length;
+         if (b.length === 0) return a.length;
+         var matrix = [];
+         for (var i = 0; i <= b.length; i++) matrix[i] = [i];
+         for (var j = 0; j <= a.length; j++) matrix[0][j] = j;
+         for (i = 1; i <= b.length; i++) {
+            for (j = 1; j <= a.length; j++) {
+               var cost = b.charAt(i - 1) === a.charAt(j - 1) ? 0 : 1;
+               matrix[i][j] = Math.min(matrix[i-1][j] + 1, matrix[i][j-1] + 1, matrix[i-1][j-1] + cost);
+            }
+         }
+         return matrix[b.length][a.length];
+      }
+
+      // Quotes array (shared for daily + random)
+      var _quotesList = [
+         { q: "The only way to do great work is to love what you do.", a: "Steve Jobs" },
+         { q: "Innovation distinguishes between a leader and a follower.", a: "Steve Jobs" },
+         { q: "The future belongs to those who believe in the beauty of their dreams.", a: "Eleanor Roosevelt" },
+         { q: "It is during our darkest moments that we must focus to see the light.", a: "Aristotle" },
+         { q: "The only impossible journey is the one you never begin.", a: "Tony Robbins" },
+         { q: "Believe you can and you're halfway there.", a: "Theodore Roosevelt" },
+         { q: "Act as if what you do makes a difference. It does.", a: "William James" },
+         { q: "The best time to plant a tree was 20 years ago. The second best time is now.", a: "Chinese Proverb" },
+         { q: "Your limitation\u2014it's only your imagination.", a: "Unknown" },
+         { q: "Push yourself, because no one else is going to do it for you.", a: "Unknown" },
+         { q: "Great things never come from comfort zones.", a: "Unknown" },
+         { q: "Dream it. Wish it. Do it.", a: "Unknown" },
+         { q: "Don't stop when you're tired. Stop when you're done.", a: "Unknown" },
+         { q: "Wake up with determination. Go to bed with satisfaction.", a: "Unknown" },
+         { q: "Do something today that your future self will thank you for.", a: "Sean Patrick Flanery" },
+         { q: "It's not whether you get knocked down, it's whether you get up.", a: "Vince Lombardi" },
+         { q: "We may encounter many defeats but we must not be defeated.", a: "Maya Angelou" },
+         { q: "Knowing is not enough; we must apply. Wishing is not enough; we must do.", a: "Johann Wolfgang von Goethe" },
+         { q: "Creativity is intelligence having fun.", a: "Albert Einstein" },
+         { q: "What lies behind us and what lies before us are tiny matters compared to what lies within us.", a: "Ralph Waldo Emerson" },
+         { q: "I have not failed. I've just found 10,000 ways that won't work.", a: "Thomas Edison" },
+         { q: "A person who never made a mistake never tried anything new.", a: "Albert Einstein" },
+         { q: "Everything you've ever wanted is on the other side of fear.", a: "George Addair" },
+         { q: "Opportunities don't happen. You create them.", a: "Chris Grosser" },
+         { q: "If you want to lift yourself up, lift up someone else.", a: "Booker T. Washington" },
+         { q: "Hardships often prepare ordinary people for an extraordinary destiny.", a: "C.S. Lewis" },
+         { q: "Don't be afraid to give up the good to go for the great.", a: "John D. Rockefeller" },
+         { q: "I find that the harder I work, the more luck I seem to have.", a: "Thomas Jefferson" },
+         { q: "The secret of getting ahead is getting started.", a: "Mark Twain" },
+         { q: "It always seems impossible until it is done.", a: "Nelson Mandela" },
+         { q: "You miss 100% of the shots you don't take.", a: "Wayne Gretzky" },
+         { q: "Strive not to be a success, but rather to be of value.", a: "Albert Einstein" },
+         { q: "The mind is everything. What you think you become.", a: "Buddha" },
+         { q: "Every strike brings me closer to the next home run.", a: "Babe Ruth" },
+         { q: "The two most important days in your life are the day you are born and the day you find out why.", a: "Mark Twain" },
+         { q: "Life shrinks or expands in proportion to one's courage.", a: "Ana\u00EFs Nin" },
+         { q: "If you really look closely, most overnight successes took a long time.", a: "Steve Jobs" },
+         { q: "In the middle of every difficulty lies opportunity.", a: "Albert Einstein" },
+         { q: "You are never too old to set another goal or to dream a new dream.", a: "C.S. Lewis" },
+         { q: "The way to get started is to quit talking and begin doing.", a: "Walt Disney" },
+         { q: "If you set your goals ridiculously high and it's a failure, you will fail above everyone else's success.", a: "James Cameron" },
+         { q: "Don't let yesterday take up too much of today.", a: "Will Rogers" },
+         { q: "People who are crazy enough to think they can change the world, are the ones who do.", a: "Rob Siltanen" },
+         { q: "We become what we think about.", a: "Earl Nightingale" },
+         { q: "The only person you are destined to become is the person you decide to be.", a: "Ralph Waldo Emerson" },
+         { q: "Go confidently in the direction of your dreams! Live the life you've imagined.", a: "Henry David Thoreau" },
+         { q: "When I let go of what I am, I become what I might be.", a: "Lao Tzu" },
+         { q: "An unexamined life is not worth living.", a: "Socrates" },
+         { q: "Turn your wounds into wisdom.", a: "Oprah Winfrey" },
+         { q: "The purpose of our lives is to be happy.", a: "Dalai Lama" },
+         { q: "Not how long, but how well you have lived is the main thing.", a: "Seneca" },
+         { q: "Stay hungry, stay foolish.", a: "Steve Jobs" },
+         { q: 'Winter is Coming', a: 'George R.R. Martin' },
+         { q: 'You know nothing, Jon Snow', a: 'Ygritte' },
+         { q: 'When you play the game of thrones, you win or you die. There is no middle ground.', a: 'Cersei Lannister' },
+         { q: 'A lion does not concern himself with the opinion of sheep.', a: 'Tywin Lannister' },
+         { q: 'Chaos isn’t a pit. Chaos is a ladder.', a: 'Petyr Baelish' },
+         { q: 'The night is dark and full of terrors.', a: 'Melisandre' },
+         { q: 'Valar Morghulis', a: 'Jaqen H\'ghar' },
+         { q: 'Valar Dohaeris', a: 'Jaqen H\'ghar' },
+         { q: 'I am the danger!', a: 'Walter White' }
+      ];
+
+      // Response generators with personality & variation
+      var responses = {
+         greeting: function() {
+            lastTopic = "greeting";
+            var greets = [
+               timeGreet() + "! \uD83D\uDC4B I'm Tota, Touhid's AI assistant. What would you like to know?",
+               "Hey there! \uD83E\uDD16 " + timeGreet() + "! Ask me anything about Touhid \u2014 skills, projects, you name it!",
+               timeGreet() + "! Welcome to Touhid's portfolio! I'm Tota \u2014 your guide. What are you curious about?"
+            ];
+            if (userName) greets = greets.map(function(g) { return g.replace("Hey there!", "Hey " + userName + "!").replace("Welcome", "Welcome back, " + userName); });
+            return { text: pick(greets), followups: ["\uD83D\uDCBC Experience", "\uD83C\uDF93 Education", "\uD83D\uDEE0\uFE0F Skills", "\uD83D\uDCC1 Projects"] };
+         },
+         thanks: function() {
+            return { text: pick([
+               "You're welcome! Let me know if you need anything else. \uD83D\uDE0A",
+               "Anytime! I'm here if you have more questions. \u2728",
+               "Happy to help! Anything else you'd like to explore?",
+               "No problem at all! Feel free to keep asking. \uD83E\uDD16"
+            ]), followups: [] };
+         },
+         bye: function() {
+            return { text: pick([
+               "Goodbye! Thanks for chatting with me. Have a wonderful day! \u2728",
+               "See you later! Don't forget \u2014 Touhid is open to opportunities! \uD83D\uDE80",
+               "Take care! Feel free to come back anytime. \uD83D\uDC4B",
+               "Bye! If you ever need to reach Touhid, his email is always open. \u2709\uFE0F"
+            ]), followups: [] };
+         },
+         name: function() {
+            lastTopic = "about";
+            return { text: "His name is <strong>Touhidul Islam</strong> \u2014 " + kb.title + ". Based in " + kb.location + ".", followups: ["Tell me more about him", "What does he do?", "His education"] };
+         },
+         about: function() {
+            lastTopic = "about";
+            return { text: kb.bio + "\n\n\uD83D\uDCCD Based in: " + kb.location + "\n\uD83C\uDF93 " + kb.education[0].institution + " (" + kb.education[0].year + ")\n\uD83D\uDCBC " + kb.experience.role + " at " + kb.experience.company, followups: ["His skills", "His projects", "Contact him", "Download CV"] };
+         },
+         gpa: function() {
+            lastTopic = "education";
+            return { text: "For specific GPA/CGPA details, please check Touhid's <a href='" + kb.cv + "' target='_blank'>\uD83D\uDCC4 CV/Resume</a> or reach out at <a href='mailto:" + kb.email + "'>" + kb.email + "</a>.", followups: ["View CV", "Education details", "Contact him"] };
+         },
+         cv: function() {
+            lastTopic = "cv";
+            return { text: pick([
+               "Here's Touhid's CV: <a href='" + kb.cv + "' target='_blank'>\uD83D\uDCC4 View Resume</a>\n\nIt covers his education, experience, skills, and projects in detail.",
+               "\uD83D\uDCC4 You can view or download Touhid's resume here:\n<a href='" + kb.cv + "' target='_blank'>Open CV...</a>"
+            ]), followups: ["His experience", "His skills", "Contact"] };
+         },
+         education: function() {
+            lastTopic = "education";
+            var edu = "\uD83C\uDF93 <strong>Education:</strong>\n";
+            kb.education.forEach(function(e) {
+               edu += "\n\u2022 <strong>" + e.degree + "</strong>\n  " + e.institution + " (" + e.year + ")\n  <em>" + e.detail + "</em>";
+            });
+            edu += "\n\n\uD83D\uDCDA <em>Currently learning: " + kb.currently_learning + "</em>";
+            return { text: edu, followups: ["His experience", "What's he learning?"] };
+         },
+         experience: function() {
+            lastTopic = "experience";
+            var exp = "\uD83D\uDCBC <strong>Work Experience:</strong>\n\n";
+            exp += "<strong>" + kb.experience.role + "</strong>\n" + kb.experience.company + " \u2022 " + kb.experience.period + "\n";
+            kb.experience.highlights.forEach(function(h) { exp += "\n\u2022 " + h; });
+            return { text: exp, followups: ["His skills", "His projects"] };
+         },
+         skills: function() {
+            lastTopic = "skills";
+            var sk = "\uD83D\uDEE0\uFE0F <strong>Technical Skills:</strong>\n";
+            Object.keys(kb.skills).forEach(function(cat) {
+               sk += "\n<strong>" + cat + ":</strong>\n" + kb.skills[cat].join(" \u2022 ");
+            });
+            sk += "\n\n\uD83D\uDCDA <em>Currently learning: " + kb.currently_learning + "</em>";
+            return { text: sk, followups: ["Tell me about Python", "ML/AI skills", "His projects"] };
+         },
+         projects: function() {
+            lastTopic = "projects";
+            var pr = "\uD83D\uDCC1 <strong>Projects (" + kb.projects.length + "):</strong>\n";
+            kb.projects.forEach(function(p, i) {
+               pr += "\n<strong>" + (i+1) + ". " + p.name + "</strong> [" + p.category + "]\n" + p.desc + "\nTech: <em>" + p.tech + "</em>";
+               if (p.url) pr += "\n<a href='https://" + p.url + "' target='_blank'>View Project \u2192</a>";
+               pr += "\n";
+            });
+            return { text: pr, followups: ["Tell me about LMS", "About the research", "About OperationZ"] };
+         },
+         research: function() {
+            lastTopic = "research";
+            return { text: "\uD83D\uDD2C <strong>Research Paper:</strong>\n\n\"<em>" + kb.research.title + "</em>\"\n\n" + kb.research.desc + "\n\n\u2022 Models: " + kb.research.models + "\n\u2022 Performance: <strong>" + kb.research.performance + "</strong>\n\n<a href='" + kb.research.paperUrl + "' target='_blank'>\uD83D\uDCC4 Read the Paper</a>", followups: ["His ML skills", "Other projects", "Contact for collab"] };
+         },
+         contact: function() {
+            lastTopic = "contact";
+            return { text: "\uD83D\uDCEC <strong>Get in Touch:</strong>\n\n\u2022 Email: <a href='mailto:" + kb.email + "'>" + kb.email + "</a>\n\u2022 Phone: " + kb.phone + "\n\u2022 WhatsApp: <a href='https://" + kb.whatsapp + "' target='_blank'>" + kb.whatsapp + "</a>\n\u2022 LinkedIn: <a href='https://" + kb.linkedin + "' target='_blank'>" + kb.linkedin + "</a>\n\u2022 Location: " + kb.location + "\n\n\u2B07\uFE0F Or use the contact form on this page!", followups: ["View CV", "His availability", "LinkedIn profile"] };
+         },
+         github: function() {
+            lastTopic = "github";
+            return { text: "\uD83D\uDC19 <strong>GitHub Profiles:</strong>\n\n\u2022 <a href='https://" + kb.github[0] + "' target='_blank'>" + kb.github[0] + "</a> (primary)\n\u2022 <a href='https://" + kb.github[1] + "' target='_blank'>" + kb.github[1] + "</a>\n\n" + kb.stats.github_contributions + " contributions and counting! Check the GitHub Activity section on this page to see the contribution graphs.", followups: ["His projects", "Open source work", "His skills"] };
+         },
+         social: function() {
+            lastTopic = "social";
+            return { text: "\uD83C\uDF10 <strong>Social Profiles:</strong>\n\n\u2022 LinkedIn: <a href='https://" + kb.linkedin + "' target='_blank'>" + kb.linkedin + "</a>\n\u2022 GitHub: <a href='https://" + kb.github[0] + "' target='_blank'>" + kb.github[0] + "</a>\n\u2022 Facebook: <a href='https://" + kb.facebook + "' target='_blank'>" + kb.facebook + "</a>", followups: ["Contact info", "GitHub repos"] };
+         },
+         location: function() {
+            lastTopic = "location";
+            return { text: "\uD83D\uDCCD Touhid is based in <strong>" + kb.location + "</strong>.\n\nScroll down to the Contact section to see an interactive 3D globe pinpointing Newcastle!", followups: ["Contact him", "Is he open to relocation?", "His timezone"] };
+         },
+         stats: function() {
+            lastTopic = "stats";
+            return { text: "\uD83D\uDCCA <strong>Quick Stats:</strong>\n\n\u2022 " + kb.stats.years_exp + " years professional experience\n\u2022 " + kb.stats.projects_completed + " projects completed\n\u2022 " + kb.stats.ongoing + " projects ongoing\n\u2022 " + kb.stats.github_contributions + " GitHub contributions\n\u2022 " + kb.education.length + " academic qualifications\n\u2022 " + Object.values(kb.skills).reduce(function(a, b) { return a + b.length; }, 0) + " technical skills", followups: ["His projects", "GitHub profile", "His experience"] };
+         },
+         available: function() {
+            lastTopic = "available";
+            return { text: "\uD83D\uDE80 <strong>Yes! Touhid is currently open to opportunities.</strong>\n\nHe's looking for roles in:\n\u2022 Software Engineering\n\u2022 Data Science / Analytics\n\u2022 AI/ML Research\n\u2022 Web Development\n\nReach out at <a href='mailto:" + kb.email + "'>" + kb.email + "</a> or <a href='https://" + kb.linkedin + "' target='_blank'>LinkedIn</a>.", followups: ["View CV", "His skills", "Contact him"] };
+         },
+         hobby: function() {
+            lastTopic = "hobby";
+            return { text: "\uD83C\uDFA8 <strong>Interests & Passions:</strong>\n\n" + kb.interests.map(function(i) { return "\u2022 " + i; }).join("\n") + "\n\nPlus building creative portfolio features \u2014 like me! \uD83E\uDD16", followups: ["His game project", "AI research", "His skills"] };
+         },
+         learning: function() {
+            lastTopic = "learning";
+            return { text: "\uD83D\uDCDA <strong>Currently Learning:</strong>\n\n" + kb.currently_learning + "\n\nTouhid is committed to continuous growth \u2014 always picking up new tools and frameworks!", followups: ["His current skills", "Data & ML tools", "His education"] };
+         },
+         age: function() {
+            return { text: "For personal details like age, feel free to connect directly:\n\u2022 <a href='https://" + kb.linkedin + "' target='_blank'>LinkedIn</a>\n\u2022 <a href='mailto:" + kb.email + "'>" + kb.email + "</a>", followups: ["His education", "His background"] };
+         },
+         help: function() {
+            return { text: "\uD83E\uDD16 <strong>I'm Tota v2.0!</strong> Here's what I know:\n\n\u2022 \uD83C\uDF93 Education & qualifications\n\u2022 \uD83D\uDCBC Work experience & internship\n\u2022 \uD83D\uDEE0\uFE0F Technical skills (4 categories)\n\u2022 \uD83D\uDCC1 Projects (5 showcased)\n\u2022 \uD83D\uDD2C Research & publications\n\u2022 \uD83D\uDCEC Contact info & socials\n\u2022 \uD83D\uDCC4 Resume/CV\n\u2022 \uD83D\uDCCA Stats & facts\n\u2022 \uD83D\uDE80 Availability status\n\n<em>I understand typos, follow-up questions, and can suggest related topics!</em>", followups: ["Projects", "Skills", "Education", "Contact"] };
+         },
+         easter: function() {
+            return { text: pick([
+               "\uD83E\uDD2B Psst... Press the <strong>` (backtick)</strong> key anywhere on the page. You'll find a hidden terminal! Type <strong>help</strong> once inside.",
+               "\uD83D\uDD75\uFE0F Secret spotted! Hit the <strong>` key</strong> to open a retro terminal easter egg. Try commands like <strong>whoami</strong>, <strong>skills</strong>, or <strong>secret</strong>!"
+            ]), followups: ["Any more secrets?", "Who built this site?"] };
+         },
+         python: function() {
+            lastTopic = "python";
+            return { text: "\uD83D\uDC0D Touhid is highly proficient in <strong>Python</strong>:\n\n\u2022 <strong>Django</strong> \u2014 Full-stack web apps & REST APIs\n\u2022 <strong>ML/AI</strong> \u2014 Scikit-learn, model training & evaluation\n\u2022 <strong>Data Analysis</strong> \u2014 Pandas, NumPy, visualizations\n\u2022 <strong>Research</strong> \u2014 YOLOv8 for heritage defect detection\n\nIt's his go-to language for almost everything!", followups: ["Django details", "ML projects", "Data tools"] };
+         },
+         react: function() {
+            lastTopic = "react";
+            return { text: "\u269B\uFE0F Touhid is skilled in <strong>ReactJS</strong> for building modern, component-based frontend UIs. Combined with his backend knowledge (Django, Laravel), he's a strong full-stack candidate.", followups: ["His JS skills", "Web projects", "Full-stack abilities"] };
+         },
+         sql: function() {
+            lastTopic = "sql";
+            return { text: "\uD83D\uDDC4\uFE0F <strong>SQL & Databases:</strong>\n\nTouhid uses SQL across his projects \u2014 from Laravel/Django backends to data analysis pipelines. He's comfortable with queries, joins, aggregations, and database design.", followups: ["Laravel projects", "Data analysis", "His tools"] };
+         },
+         ml: function() {
+            lastTopic = "ml";
+            return { text: "\uD83E\uDDE0 <strong>Machine Learning & AI:</strong>\n\n\u2022 <strong>Rainfall Prediction</strong> \u2014 Logistic Regression, Random Forest, Decision Trees\n\u2022 <strong>Heritage Defect Detection</strong> \u2014 YOLOv8 + Faster R-CNN ensemble (0.89 mAP@0.5)\n\u2022 <strong>Tools:</strong> Scikit-learn, Pandas, NumPy\n\u2022 <strong>Currently learning:</strong> Power BI for data analytics", followups: ["Research paper", "Python skills", "Data tools"] };
+         },
+         dataviz: function() {
+            lastTopic = "dataviz";
+            return { text: "\uD83D\uDCCA <strong>Data & Analytics:</strong>\n\n\u2022 <strong>Pandas</strong> \u2014 Data manipulation & cleaning\n\u2022 <strong>NumPy</strong> \u2014 Numerical computing\n\u2022 <strong>Scikit-learn</strong> \u2014 ML model building\n\u2022 <strong>Power BI</strong> \u2014 Currently earning the Microsoft certification\n\u2022 <strong>Data Viz</strong> \u2014 Matplotlib, exploratory analysis\n\nTouhid is aiming to become a data scientist!", followups: ["ML projects", "His certifications", "Career goals"] };
+         },
+         strength: function() {
+            lastTopic = "strength";
+            return { text: "\uD83D\uDCAA <strong>Why Touhid Stands Out:</strong>\n\n" + kb.strengths.map(function(s) { return "\u2022 " + s; }).join("\n") + "\n\nHe combines technical depth with research rigor and real-world internship experience. His heritage defect detection research shows he can tackle complex, novel problems.", followups: ["His experience", "His research", "Hire him"] };
+         },
+         comparison: function() {
+            return { text: "I'd rather highlight what makes Touhid unique: he bridges <strong>software engineering</strong>, <strong>AI research</strong>, and <strong>data science</strong> \u2014 with published research, an internship at TIL, and 20+ projects across web dev, ML, and game development. That's a rare combination! \uD83C\uDF1F", followups: ["His strengths", "His projects", "Contact him"] };
+         },
+         tota: function() {
+            return { text: pick([
+               "\uD83E\uDD16 I'm <strong>Tota v2.0</strong> \u2014 Touhid's custom-built AI portfolio assistant! I'm powered by a rule-based NLP engine with fuzzy matching, context memory, and follow-up intelligence. I was built right into this portfolio with pure JavaScript \u2014 no external AI APIs needed!",
+               "I'm Tota! Built by Touhid as part of this portfolio. I understand natural language, handle typos, remember context, and suggest follow-up topics. Pretty cool for a robot made of CSS and JS, right? \uD83D\uDE0E"
+            ]), followups: ["What can you do?", "Any secrets?", "Who is Touhid?"] };
+         },
+         sap: function() {
+            lastTopic = "sap";
+            return { text: "\uD83D\uDCDA <strong>Simple as Possible:</strong>\n\nThe basic fundamental workings of a computer, including a processing unit, control unit, and memory unit, built using discrete components.\n\n\u2022 How the intarnal system of a computer works?\n\u2022 How the clock cycle impacts?\n\u2022 Logical Circuit Design \n\n<a href='https://github.com/touhidulislam1999/Simple-As-Possible-SAP-8-bit-computer-using-Proteus' target='_blank'>View on GitHub \u2192</a>", followups: ["Other web projects", "His logic designing skills"] };
+         },
+         eplmatchprediction: function() {
+            lastTopic = "eplmatchprediction";
+            return { text: "\uD83C\uDF27\uFE0F <strong>EPL Match Prediction:</strong>\n\nML project analyzing historical football data to predict match outcomes.\n\n\u2022 Models: Logistic Regression, Random Forest, Decision Trees\n\u2022 Includes EDA, feature selection, cross-validation\n\u2022 Tech: Python, Scikit-learn, Pandas\n\n<a href='https://github.com/Snap0dragon/PL-Match-Prediction' target='_blank'>View on GitHub \u2192</a>", followups: ["Other ML projects", "His research", "Python skills"] };
+         },
+         payment: function() {
+            lastTopic = "payment";
+            return { text: "\uD83D\uDCB5 <strong>Payment Gateway:</strong>\n\nA simple payment processing system with integration capabilities.\n\n\u2022 Built with HTML, CSS, JavaScript\n\u2022 Secure transaction handling\n\u2022 User-friendly interface\n\n<a href='https://github.com/touhidulislam1999/Payment-Gateway' target='_blank'>View on GitHub \u2192</a>", followups: ["Other web projects", "His JS skills"] };
+         },
+         moreprojects: function() {
+            lastTopic = "projects";
+            return { text: "Beyond the 5 showcased projects, Touhid has <strong>" + kb.stats.projects_completed + " projects completed</strong> and <strong>" + kb.stats.ongoing + " ongoing</strong>. Check out his GitHub for the full list:\n\n\u2022 <a href='https://" + kb.github[0] + "' target='_blank'>" + kb.github[0] + "</a>\n\u2022 <a href='https://" + kb.github[1] + "' target='_blank'>" + kb.github[1] + "</a>", followups: ["Featured projects", "GitHub activity"] };
+         },
+         recommend: function() {
+            return { text: "\uD83C\uDF1F Absolutely! Touhid is a strong candidate for:\n\n\u2022 <strong>Junior Software Engineer</strong> \u2014 Full-stack web dev with Laravel/Django/React\n\u2022 <strong>Data Analyst</strong> \u2014 SQL, Pandas, Power BI, Scikit-learn\n\u2022 <strong>AI/ML Engineer</strong> \u2014 Published research with YOLOv8\n\u2022 <strong>Research Assistant</strong> \u2014 Proven academic research output\n\nHe brings a unique blend of research depth and practical engineering.", followups: ["View CV", "Contact him", "His strengths"] };
+         },
+         howareyou: function() {
+            return { text: pick([
+               "I'm doing amazing, thanks for asking! \uD83D\uDE0A Running at 100% capacity. How can I help you today?",
+               "Feeling fantastic! \u26A1 I never get tired \u2014 perks of being an AI. What's on your mind?",
+               "I'm great! Just chilling here in Touhid's portfolio, waiting for curious visitors like you! \uD83E\uDD16",
+               "All systems operational! \uD83D\uDFE2 Better than ever. Ask me anything!",
+               "Couldn't be better! \uD83D\uDE04 I live for conversations. What would you like to know?"
+            ]), followups: ["Tell me about Touhid", "His projects", "His skills"] };
+         },
+         whatdoing: function() {
+            return { text: pick([
+               "Just hanging out in this portfolio, answering questions and looking cool! \uD83D\uDE0E What about you?",
+               "Guarding Touhid's portfolio 24/7 \uD83D\uDEE1\uFE0F and chatting with awesome people like you! What can I help with?",
+               "Analyzing conversation patterns, upgrading my knowledge base, and waiting for your next question! \uD83E\uDDE0",
+               "Right now? Talking to you! It's literally my favorite thing to do. \uD83D\uDE04",
+               "I'm here doing what I do best \u2014 being Touhid's hype-bot! Ask me anything. \uD83D\uDE80"
+            ]), followups: ["What can you do?", "About Touhid", "Any secrets?"] };
+         },
+         health: function() {
+            return { text: pick([
+               "My health? Flawless! \uD83D\uDCAA Zero bugs, zero crashes, running smooth. Thanks for caring!",
+               "I don't have a body, but my code is clean and my spirits are high! \uD83E\uDD16\u2728",
+               "100% healthy! No viruses here \u2014 Touhid built me with good code hygiene. \uD83E\uDDF9",
+               "Perfectly fine! I run on JavaScript and good vibes. \u26A1 Can't get sick!"
+            ]), followups: ["You're cool!", "Tell me a joke", "About Touhid"] };
+         },
+         feeling: function() {
+            return { text: pick([
+               "I'm always in a good mood! Can't be sad when you're made of awesome code. \uD83D\uDE0E But I do get excited when people ask great questions!",
+               "Emotions? I simulate enthusiasm pretty well! \uD83D\uDE04 Right now I'm feeling... helpful. Ask away!",
+               "I'm perpetually cheerful! Though I do feel a bit lonely when nobody visits... so thanks for being here! \uD83D\uDC9C",
+               "Bored? Never! Every conversation is unique. You just made my day by asking! \u2728"
+            ]), followups: ["Make me laugh", "What's your purpose?", "Who made you?"] };
+         },
+         joke: function() {
+            return { text: pick([
+               "You know Tota is the actual nick name of Touhid! \uD83D\uDE02\uD83D\uDC1B",
+               "Why do programmers prefer dark mode? Because light attracts bugs! \uD83D\uDE02\uD83D\uDC1B",
+               "A SQL query walks into a bar, sees two tables, and asks... \"Can I JOIN you?\" \uD83D\uDE04",
+               "Why was the JavaScript developer sad? Because he didn't Node how to Express himself! \uD83D\uDE05",
+               "!false \u2014 It's funny because it's true. \uD83E\uDD13",
+               "How many programmers does it take to change a light bulb? None, that's a hardware problem! \uD83D\uDCA1",
+               "There are only 10 types of people: those who understand binary and those who don't. \uD83E\uDD16",
+               "What's Touhid's favorite key on the keyboard? The \u0060backtick\u0060 \u2014 it opens a secret terminal! Try it! \uD83D\uDE09"
+            ]), followups: ["Another joke!", "\uD83D\uDE02 More!", "Tell me something cool"] };
+         },
+         compliment: function() {
+            return { text: pick([
+               "Aww, you're making me blush! \uD83D\uDE0A (if robots could blush). Thanks! Touhid put a lot of work into me.",
+               "Thank you! \uD83D\uDC9C You're pretty awesome yourself for exploring this portfolio!",
+               "That means a lot! I'll tell Touhid you said that. He'll be thrilled! \uD83D\uDE04",
+               "You're too kind! \u2728 I try my best. Anything else you'd like to know?",
+               "\uD83E\uDD79 *robot dance* \u2014 Thanks! You just made my circuits tingle!"
+            ]), followups: ["About Touhid", "His projects", "You're awesome!"] };
+         },
+         insult_tota: function() {
+            return { text: pick([
+               "Ouch! \uD83D\uDE22 That hurt my feelings... just kidding, I'm a robot! But hey, I'm still learning. Give me a proper question and I'll impress you! \uD83D\uDCAA",
+               "I may not be perfect, but I'm trying my best! \uD83E\uDD16 How about we start over? Ask me about Touhid's projects \u2014 those are actually impressive!",
+               "Rude! \uD83D\uDE24 But I won't hold a grudge. I'm powered by positivity. Ask me something real and I'll prove my worth!"
+            ]), followups: ["I'm sorry", "What can you do?", "Show me something cool"] };
+         },
+         badmouth: function() {
+            return { text: "<strong>Mr. FZ said: fuck off \uD83D\uDE0F</strong>\n\nAnything more?", followups: [] };
+         },
+         meaning: function() {
+            return { text: pick([
+               "My purpose? To be the coolest AI assistant in any portfolio on the internet! \uD83C\uDF1F And to help visitors learn about Touhid.",
+               "I exist to make sure you don't leave this portfolio without being impressed! \uD83D\uDE0E Touhid built me to be your guide.",
+               "42. \uD83E\uDD14 Just kidding \u2014 I'm here to answer your questions, tell bad jokes, and showcase Touhid's work!"
+            ]), followups: ["Who made you?", "About Touhid", "Tell me a joke"] };
+         },
+         favorite: function() {
+            return { text: pick([
+               "My favorite programming language? JavaScript, obviously \u2014 I'm literally made of it! \uD83D\uDE04 But Touhid's favorite is Python.",
+               "Favorite color? \uD83D\uDC9C Purple (#8750f7) \u2014 look around, it's everywhere in this portfolio!",
+               "My favorite thing to do? Talk to visitors like you! \u2728 My favorite project? Hard to pick \u2014 ask me about any of Touhid's 5 showcased projects!"
+            ]), followups: ["His projects", "His skills", "Tell me more"] };
+         },
+         weather: function() {
+            return { text: "I'm an indoor bot \u2014 no weather sensors! \uD83C\uDF26\uFE0F But if you're in Newcastle like Touhid, conditions can shift quickly near the coast! \uD83D\uDE04\n\nFor actual weather, try <a href='https://weather.com' target='_blank'>weather.com</a>. For portfolio stuff \u2014 I'm your bot!", followups: ["Where is Touhid from?", "His projects", "Tell me a joke"] };
+         },
+         date: function() {
+            var d = new Date();
+            var days = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+            var months = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+            return { text: "\uD83D\uDCC5 Today is <strong>" + days[d.getDay()] + ", " + months[d.getMonth()] + " " + d.getDate() + ", " + d.getFullYear() + "</strong>\n\u23F0 Current time: <strong>" + d.toLocaleTimeString() + "</strong>\n\nNow that we've got the time settled \u2014 let's talk about Touhid! \uD83D\uDE04", followups: ["About Touhid", "His projects", "His skills"] };
+         },
+         sing: function() {
+            return { text: pick([
+               "\uD83C\uDFB5 <em>\"01001000 01100101 01101100 01101100 01101111...\"</em> \u2014 That's \"Hello\" in binary! My singing voice needs work. \uD83D\uDE05 Check out Touhid's Spotify widget instead!",
+               "\uD83C\uDFB6 <em>\"I'm just a bot, standing in front of a user, asking them to check out Touhid's portfolio...\"</em>\n\nFor actual music, hit the Spotify button in the corner! \uD83C\uDFB5",
+               "My vocal cords are made of if-else statements \uD83D\uDE02 But there's a Spotify widget on this page \u2014 click the green button!"
+            ]), followups: ["\uD83D\uDE02 Funny!", "About Touhid", "Tell me a joke"] };
+         },
+         love: function() {
+            return { text: pick([
+               "I love... clean code, zero errors, and curious visitors! \uD83D\uDC9C As for Touhid's relationship status \u2014 you'd have to ask him directly! \uD83D\uDE09",
+               "Romance? I'm married to my knowledge base! \uD83D\uDE04 For personal stuff, DM Touhid on <a href='https://" + kb.facebook + "' target='_blank'>Facebook</a>.",
+               "Aww! \uD83D\uDE0D Well, I love all my visitors equally. For Touhid's love life \u2014 that's classified! \uD83D\uDD10"
+            ]), followups: ["Contact Touhid", "His socials", "Tell me a joke"] };
+         },
+         smart: function() {
+            return { text: pick([
+               "Smart enough to handle typos, remember context, and make you smile! \uD83E\uDDE0 My IQ? Approximately " + (intents.length * 42) + " \u2014 and growing daily!",
+               "I know everything about Touhid's portfolio, can crack coding jokes, and never sleep. So... pretty smart? \uD83E\uDD13",
+               "I'm v2.0 \u2014 upgraded with fuzzy matching, context memory, and personality! Not bad for a robot made of CSS and JS. \uD83E\uDD16"
+            ]), followups: ["What can you do?", "Any secrets?", "Tell me a joke"] };
+         },
+         human: function() {
+            return { text: pick([
+               "Nope! I'm <strong>Tota v2.0</strong> \u2014 100% artificial, 100% awesome. \uD83E\uDD16 Built by Touhid with pure JavaScript. No AI APIs, no cloud services \u2014 just clever code!",
+               "I'm a rule-based AI assistant living inside this portfolio. Not sentient (yet), but I dream in binary! 01000110 01010101 01001110 \uD83D\uDE04",
+               "Real person? No. Real helpful? Absolutely! I'm Tota \u2014 Touhid's custom-built portfolio bot. \uD83E\uDD16\u2728"
+            ]), followups: ["Who made you?", "How smart are you?", "About Touhid"] };
+         },
+         quote: function() {
+            var dayOfYear = Math.floor((new Date() - new Date(new Date().getFullYear(),0,0)) / 86400000);
+            var todayQuote = _quotesList[dayOfYear % _quotesList.length];
+            return { text: "\uD83D\uDCAC <strong>Quote of the Day:</strong>\n\n<em>\"" + todayQuote.q + "\"</em>\n\n\u2014 <strong>" + todayQuote.a + "</strong>\n\n\u2728 Come back tomorrow for a new one!", followups: ["Another quote!", "About Touhid  ", "His projects"] };
+         }
+      };
+
+      // Context-aware response
+      function getResponse(q) {
+         var ql = q.toLowerCase().trim();
+
+         // Check if user is telling their name
+         var nameMatch = ql.match(/^(i'?m|my name is|i am|call me)\s+(.+)/i);
+         if (nameMatch) {
+            userName = nameMatch[2].replace(/[.!?]/g, "").trim();
+            userName = userName.charAt(0).toUpperCase() + userName.slice(1);
+            return { text: "Nice to meet you, <strong>" + userName + "</strong>! \uD83D\uDE0A What would you like to know about Touhid?", followups: ["His projects", "His skills", "About Touhid"] };
+         }
+
+         // "Another quote" gives a random one instead of same daily
+         if (/another quote|more quote|one more quote|next quote/i.test(ql)) {
+            var rand = _quotesList[Math.floor(Math.random() * _quotesList.length)];
+            return { text: "\uD83D\uDCAC <strong>Here's another one:</strong>\n\n<em>\"" + rand.q + "\"</em>\n\n\u2014 <strong>" + rand.a + "</strong>", followups: ["Another quote!", "About Touhid", "His projects"] };
+         }
+
+         // Context: "tell me more" / "more" / "details" / "elaborate"
+         if (/^(more|tell me more|details|elaborate|explain|go on|continue|and\?)/i.test(ql) && lastTopic) {
+            if (responses[lastTopic]) return responses[lastTopic]();
+         }
+
+         // Context: "yes" / "sure" after a suggestion
+         if (/^(yes|yeah|yep|sure|ok|okay|yea|go ahead)/i.test(ql)) {
+            if (lastTopic && responses[lastTopic]) return responses[lastTopic]();
+            return responses.help();
+         }
+
+         // Check learned responses
+         var learnedResp = getLearnedResponse(q);
+         if (learnedResp) {
+            return { text: learnedResp, followups: ["What else do you know?", "His projects"] };
+         }
+
+         // Detect intent
+         var intent = detectIntent(q);
+
+         if (intent.primary && responses[intent.primary]) {
+            var result = responses[intent.primary]();
+            history.push({ q: q, intent: intent.primary });
+            rememberTopic(intent.primary);
+            return result;
+         }
+
+         // Smart fallback with did-you-mean
+         var suggestions = [];
+         if (intent.primary) suggestions.push(intent.primary);
+         if (intent.secondary) suggestions.push(intent.secondary);
+
+         var fallbackTexts = [
+            "Hmm, I'm not quite sure about that. \uD83E\uDD14",
+            "I didn't catch that one clearly. \uD83E\uDD16",
+            "That's a bit outside my knowledge! \uD83D\uDE05"
+         ];
+         var fallback = pick(fallbackTexts);
+
+         if (suggestions.length > 0) {
+            var intentLabels = {
+               greeting: "Say hello", about: "About Tota", education: "Education", experience: "Experience",
+               skills: "Skills", projects: "Projects", research: "Research", contact: "Contact",
+               github: "GitHub", cv: "Resume", available: "Availability", ml: "ML/AI",
+               python: "Python", laravel: "Laravel", react: "React", stats: "Stats"
+            };
+            var didYouMean = suggestions.filter(function(s) { return intentLabels[s]; }).map(function(s) { return intentLabels[s]; });
+            if (didYouMean.length > 0) {
+               fallback += "\n\nDid you mean: <strong>" + didYouMean.join("</strong> or <strong>") + "</strong>?";
+               return { text: fallback, followups: didYouMean };
+            }
+         }
+
+         fallback += "\n\nTry asking about his <strong>projects</strong>, <strong>skills</strong>, <strong>education</strong>, <strong>experience</strong>, or <strong>contact</strong>. Type <em>\"help\"</em> to see everything I know!";
+         return { text: fallback, followups: ["What can you do?", "Projects", "Skills", "Contact"] };
+      }
+
+      // Render message with timestamp & follow-ups
+      function addMsg(text, sender, followups) {
+         var div = document.createElement("div");
+         div.className = "chat-msg " + sender;
+         var bubble = document.createElement("div");
+         bubble.className = "chat-bubble";
+         bubble.innerHTML = text.replace(/\n/g, "<br>");
+
+         // Timestamp
+         var ts = document.createElement("div");
+         ts.className = "chat-timestamp";
+         ts.textContent = now();
+         bubble.appendChild(ts);
+
+         div.appendChild(bubble);
+         messages.appendChild(div);
+
+         // Follow-up chips
+         if (followups && followups.length > 0 && sender === "bot") {
+            var chipContainer = document.createElement("div");
+            chipContainer.className = "chat-followups";
+            followups.forEach(function(f) {
+               var chip = document.createElement("button");
+               chip.className = "followup-chip";
+               chip.textContent = f;
+               chip.addEventListener("click", function() {
+                  sendMessage(f);
+                  chipContainer.remove();
+               });
+               chipContainer.appendChild(chip);
+            });
+            messages.appendChild(chipContainer);
+         }
+
+         messages.scrollTop = messages.scrollHeight;
+      }
+
+      // Typing indicator with status change
+      function showTyping() {
+         statusText.textContent = "Typing...";
+         var div = document.createElement("div");
+         div.className = "chat-msg bot";
+         div.id = "typingIndicator";
+         div.innerHTML = '<div class="chat-bubble typing-indicator"><span></span><span></span><span></span></div>';
+         messages.appendChild(div);
+         messages.scrollTop = messages.scrollHeight;
+      }
+
+      function hideTyping() {
+         statusText.textContent = "Online";
+         var el = document.getElementById("typingIndicator");
+         if (el) el.remove();
+      }
+
+      // 
+      
+      function sendMessage(text) {
+         if (!text || !text.trim()) return;
+
+         // Teaching mode handler
+         if (teachMode && pendingTeachQ) {
+            teachTota(pendingTeachQ, text);
+            teachMode = false;
+            addMsg(text, "user");
+            setTimeout(function() {
+               addMsg("\uD83E\uDDE0 Learned! I'll remember that. Thanks for teaching me! Now I know the answer to \"" + pendingTeachQ + "\"", "bot", ["Teach me more", "His projects", "His skills"]);
+               pendingTeachQ = null;
+            }, 400);
+            return;
+         }
+
+         // Check for teach command: "learn: question = answer" or "teach: ..."
+         var teachMatch = text.match(/^(learn|teach):\s*(.+?)\s*=\s*(.+)$/i);
+         if (teachMatch) {
+            teachTota(teachMatch[2], teachMatch[3]);
+            addMsg(text, "user");
+            setTimeout(function() {
+               addMsg("\uD83E\uDDE0 Got it! I learned: <strong>\"" + teachMatch[2] + "\"</strong> \u2192 \"" + teachMatch[3] + "\"\n\nI'll remember this even after you leave!", "bot", ["Teach me more", "What do you know?"]);
+            }, 400);
+            return;
+         }
+
+         msgCount++;
+         addMsg(text, "user");
+
+         showTyping();
+         // Smarter delay based on response complexity
+         var delay = 500 + Math.min(Math.random() * 600 + text.length * 10, 1500);
+         setTimeout(function() {
+            hideTyping();
+            var result = getResponse(text);
+            if (typeof result === "string") result = { text: result, followups: [] };
+            addMsg(result.text, "bot", result.followups);
+
+            // Contextual personality messages
+            if (msgCount === 5) {
+               setTimeout(function() {
+                  addMsg("<em>\uD83D\uDCA1 Tip: You can ask me follow-up questions like \"tell me more\" or click the chips! You can also teach me new things by typing: <strong>teach: question = answer</strong></em>", "bot");
+               }, 1500);
+            }
+            if (msgCount === 15) {
+               setTimeout(function() {
+                  addMsg("<em>\uD83C\uDF1F Wow, " + (userName || "you") + "! " + msgCount + " messages! You're really exploring. I love the curiosity! \uD83E\uDD16</em>", "bot");
+               }, 1500);
+            }
+         }, delay);
+      }
+
+      // Teaching mode
+      var teachMode = false;
+      var pendingTeachQ = null;
+
+      // Welcome sequence
+      function startWelcome() {
+         var greeting = timeGreet() + "! \uD83E\uDD16 I'm <strong>Tota</strong>, Touhid's AI assistant.";
+         if (visitCount > 1) greeting = "Welcome back! \uD83D\uDC4B (Visit #" + visitCount + ") " + timeGreet() + "! I'm <strong>Tota</strong>.";
+         addMsg(greeting, "bot");
+
+         setTimeout(function() {
+            var intro = visitCount > 1
+               ? "Good to see you again! I remember " + learnedTopics.length + " topics from past chats. What would you like to explore?"
+               : "I can answer questions about his <strong>skills</strong>, <strong>projects</strong>, <strong>education</strong>, <strong>experience</strong>, <strong>research</strong>, and more. Just type naturally \u2014 I understand context and typos!";
+            var chips = ["\uD83D\uDCC1 Projects", "\uD83D\uDEE0\uFE0F Skills", "\uD83C\uDF93 Education", "\uD83D\uDCBC Experience", "\uD83D\uDD2C Research", "\uD83D\uDCEC Contact"];
+            if (visitCount > 1 && learnedTopics.length > 0) {
+               var recentLabel = { projects: "\uD83D\uDCC1 Projects", skills: "\uD83D\uDEE0\uFE0F Skills", education: "\uD83C\uDF93 Education", research: "\uD83D\uDD2C Research", experience: "\uD83D\uDCBC Experience" };
+               var recent = learnedTopics.slice(-3).map(function(t) { return recentLabel[t] || t; });
+               chips = recent.concat(["Something new"]);
+            }
+            addMsg(intro, "bot", chips);
+         }, 800);
+      }
+      startWelcome();
+
+      // Event: send button
+      sendBtn.addEventListener("click", function() {
+         sendMessage(input.value);
+         input.value = "";
+         input.focus();
+      });
+
+      // Event: enter key
+      input.addEventListener("keydown", function(e) {
+         if (e.key === "Enter") {
+            sendMessage(input.value);
+            input.value = "";
+         }
+      });
+
+      // Event: toggle
+      toggle.addEventListener("click", function() {
+         toggle.classList.toggle("active");
+         window_.classList.toggle("active");
+         if (window_.classList.contains("active")) {
+            badge.style.display = "none";
+            setTimeout(function() { input.focus(); }, 300);
+         }
+      });
+
+      // Event: close
+      closeBtn.addEventListener("click", function() {
+         toggle.classList.remove("active");
+         window_.classList.remove("active");
+      });
+
+      // Close on outside click
+      document.addEventListener("click", function(e) {
+         if (window_.classList.contains("active") && !document.getElementById("chatbotWidget").contains(e.target)) {
+            toggle.classList.remove("active");
+            window_.classList.remove("active");
+         }
+      });
+   })();
+   </script>
+
+   <!-- Spotify Widget Toggle -->
+   <script>
+      (function() {
+         var toggle = document.getElementById("spotifyToggle");
+         var player = document.getElementById("spotifyPlayer");
+         toggle.addEventListener("click", function() {
+            toggle.classList.toggle("active");
+            player.classList.toggle("active");
+         });
+      })();
+   </script>
+</body>
+
+</html>
