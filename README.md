@@ -1,4 +1,4 @@
-# 🌐 Faiaz Zahin - Portfolio
+# 🌐 Touhidul Islam - Portfolio
 
 Welcome to my personal portfolio repository! 🚀  
 This site showcases my projects, skills, and background as a Computer Science graduate passionate about **Data Analysis, Web Development, and AI/ML**.
